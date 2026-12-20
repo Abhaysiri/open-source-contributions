@@ -11,7 +11,7 @@ QUERY = """query($q:String!,$after:String){search(query:$q,type:ISSUE,first:50,a
   number title url state isDraft reviewDecision createdAt updatedAt repository{nameWithOwner}
   reviews(first:100){nodes{author{__typename login}}}}}}}"""
 SECTIONS = {"Merged": ["merged"], "In review": ["approved", "changes requested", "in review"],
-            "Open": ["open"], "Draft": ["draft"], "Closed": ["closed"]}
+            "Open": ["open"], "Draft": ["draft"]}  # closed PRs are hidden
 
 
 def status(pr):

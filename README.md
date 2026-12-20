@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:27 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:39 UTC; checked every 12 hours by GitHub Actions.
 
-**10** merged · **15** in review · **17** open · **1** draft · **5** closed
+**10** merged · **15** in review · **17** open · **1** draft
 
 ## Merged (10)
 
@@ -66,13 +66,3 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:27 UTC; checke
 | PR | Title | Status | Raised |
 |---|---|---|---|
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | draft | 2026-12-13 |
-
-## Closed (5)
-
-| PR | Title | Status | Raised |
-|---|---|---|---|
-| [openbao/openbao#4705](https://github.com/openbao/openbao/pull/4705) | ui: paginate the secrets engines list | closed | 2026-12-16 |
-| [cilium/cilium#50695](https://github.com/cilium/cilium/pull/50695) | cec: track submitted xDS resources across concurrent deletions | closed | 2026-12-13 |
-| [cilium/cilium#50694](https://github.com/cilium/cilium/pull/50694) | policy: collect multiple validation errors in Rule.Validate | closed | 2026-12-13 |
-| [cert-manager/cert-manager#9659](https://github.com/cert-manager/cert-manager/pull/9659) | fix(ari): persist status.acme.ari.lastError across polls until calculation succeeds | closed | 2026-11-26 |
-| [wallrj/cert-manager#2](https://github.com/wallrj/cert-manager/pull/2) | test: add baseline unit tests for issue #9639 | closed | 2026-11-24 |
