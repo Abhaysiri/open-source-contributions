@@ -43,7 +43,7 @@ def fetch():
 
 
 def render(prs):
-    groups = {n: sorted((p for p in prs if status(p) in sts), key=lambda p: sts.index(status(p))) for n, sts in SECTIONS.items()}
+    groups = {n: sorted((p for p in prs if status(p) in sts), key=lambda p: (p['repository']['nameWithOwner'].lower(), p['number'])) for n, sts in SECTIONS.items()}
     lines = [" · ".join(f"**{len(g)}** {n.lower()}" for n, g in groups.items() if g), ""]
     for name, group in groups.items():
         if not group:
