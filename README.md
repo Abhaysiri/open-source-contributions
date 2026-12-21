@@ -1,13 +1,14 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:39 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-21 05:39 UTC; checked every 12 hours by GitHub Actions.
 
-**10** merged · **15** in review · **17** open · **1** draft
+**11** merged · **16** in review · **15** open · **1** draft
 
-## Merged (10)
+## Merged (11)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
+| [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 | [kubescape/kubescape#6851](https://github.com/kubescape/kubescape/pull/6851) | fix(opaprocessor): mask secret flag values that start with a dash | merged | 2026-12-16 |
 | [kubernetes-sigs/kubespray#13876](https://github.com/kubernetes-sigs/kubespray/pull/13876) | Fix nameserver assert failing with --tags=asserts | merged | 2026-12-14 |
 | [open-telemetry/opentelemetry-operator#6053](https://github.com/open-telemetry/opentelemetry-operator/pull/6053) | Start the operator when the TargetAllocator CRD is not installed | merged | 2026-12-14 |
@@ -19,7 +20,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:39 UTC; checke
 | [cert-manager/cert-manager#9674](https://github.com/cert-manager/cert-manager/pull/9674) | Add trigger policy unit tests for ARI with renewal windows (#9639) | merged | 2026-12-03 |
 | [cert-manager/cert-manager#9649](https://github.com/cert-manager/cert-manager/pull/9649) | Add baseline unit tests for issue #9639 | merged | 2026-11-24 |
 
-## In review (15)
+## In review (16)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -35,15 +36,15 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:39 UTC; checke
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
 | [cozystack/cozystack#5699](https://github.com/cozystack/cozystack/pull/5699) | fix(monitoring): set the Grafana email lookup in the auth section | in review | 2026-12-14 |
 | [meshery/meshery#25539](https://github.com/meshery/meshery/pull/25539) | fix(mesheryctl): support CRLF line endings in SSE client | in review | 2026-12-13 |
+| [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 
-## Open (17)
+## Open (15)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
-| [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | open | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | open | 2026-12-20 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | open | 2026-12-20 |
 | [kubernetes-sigs/kind#4329](https://github.com/kubernetes-sigs/kind/pull/4329) | docs: note hostUsers false limitation in rootless | open | 2026-12-15 |
@@ -56,7 +57,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-20 12:39 UTC; checke
 | [open-telemetry/opentelemetry-collector-contrib#54380](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54380) | [receiver/hostmetrics] Filter unsupported metrics on NetBSD in TestGatherMetrics_EndToEnd | open | 2026-12-13 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | open | 2026-12-13 |
-| [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | open | 2026-12-12 |
 | [kubevirt/kubevirt#20328](https://github.com/kubevirt/kubevirt/pull/20328) | tests: separate USB input defaults from s390x runtime defaults | open | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | open | 2026-12-11 |
 | [kubernetes-sigs/kueue#21024](https://github.com/kubernetes-sigs/kueue/pull/21024) | Docs: update elastic workload limitations for flavor change from zero and TAS | open | 2026-12-11 |
