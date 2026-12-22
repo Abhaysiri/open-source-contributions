@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-21 21:46 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-22 06:43 UTC; checked every 12 hours by GitHub Actions.
 
-**17** merged · **18** in review · **14** open
+**17** merged · **18** in review · **14** open · **1** draft
 
 ## Merged (17)
 
@@ -40,7 +40,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-21 21:46 UTC; checke
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
-| [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | changes requested | 2026-12-16 |
+| [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | approved | 2026-12-16 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
 | [meshery/meshery#25539](https://github.com/meshery/meshery/pull/25539) | fix(mesheryctl): support CRLF line endings in SSE client | in review | 2026-12-13 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
@@ -67,3 +67,9 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-21 21:46 UTC; checke
 | [open-telemetry/opentelemetry-kotlin#2058](https://github.com/open-telemetry/opentelemetry-kotlin/pull/2058) | docs: correct inaccurate statements and end sample spans in finally | open | 2026-12-21 |
 | [tektoncd/dashboard#5452](https://github.com/tektoncd/dashboard/pull/5452) | Do not log errors when Tekton Triggers is not installed | open | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | open | 2026-12-13 |
+
+## Draft (1)
+
+| PR | Title | Status | Raised |
+|---|---|---|---|
+| [meshery/meshkit#1369](https://github.com/meshery/meshkit/pull/1369) | [utils] Do not leave a partial file behind when DownloadFile fails | draft | 2026-12-22 |
