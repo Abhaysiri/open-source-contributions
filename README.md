@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-22 06:43 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-22 19:19 UTC; checked every 12 hours by GitHub Actions.
 
-**17** merged · **18** in review · **14** open · **1** draft
+**18** merged · **25** in review · **33** open · **1** draft
 
-## Merged (17)
+## Merged (18)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -24,9 +24,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-22 06:43 UTC; checke
 | [oras-project/oras-www#779](https://github.com/oras-project/oras-www/pull/779) | docs(blog): move artifacts into an air-gapped environment with ORAS CLI v1.5.0 | merged | 2026-12-21 |
 | [oras-project/oras-www#780](https://github.com/oras-project/oras-www/pull/780) | docs(blog): choose TLS key exchanges, including post-quantum, with ORAS CLI v1.5.0 | merged | 2026-12-21 |
 | [passagemath/passagemath#3144](https://github.com/passagemath/passagemath/pull/3144) | MPolynomialIdeal.groebner_basis: Add algorithm='grobx' | merged | 2026-12-03 |
+| [stdlib-js/stdlib#17788](https://github.com/stdlib-js/stdlib/pull/17788) | fix: ensure correct rounding of the running sum | merged | 2026-12-22 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (18)
+## In review (25)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -42,31 +43,57 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-22 06:43 UTC; checke
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | approved | 2026-12-16 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
-| [meshery/meshery#25539](https://github.com/meshery/meshery/pull/25539) | fix(mesheryctl): support CRLF line endings in SSE client | in review | 2026-12-13 |
+| [kyverno/website#2385](https://github.com/kyverno/website/pull/2385) | docs: fix the variable name in the vpol-http-get example | approved | 2026-12-22 |
+| [kyverno/website#2386](https://github.com/kyverno/website/pull/2386) | docs: use --context-file in the kyverno apply docs | approved | 2026-12-22 |
+| [meshery/meshery#25539](https://github.com/meshery/meshery/pull/25539) | fix(mesheryctl): parse CRLF line endings in SSE client | in review | 2026-12-13 |
+| [meshery/meshery#26420](https://github.com/meshery/meshery/pull/26420) | docs: correct meshery chart README values table and version badge | in review | 2026-12-22 |
+| [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
+| [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
+| [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [oras-project/oras-www#778](https://github.com/oras-project/oras-www/pull/778) | docs: add multi-repository backup and restore to the 1.5 guide | in review | 2026-12-21 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
+| [tikv/tikv#20528](https://github.com/tikv/tikv/pull/20528) | gc_worker, raftstore: stop GcKeys from racing snapshot apply | approved | 2026-12-22 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
 
-## Open (14)
+## Open (33)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
+| [karmada-io/karmada#8218](https://github.com/karmada-io/karmada/pull/8218) | fix UnitedDeployment health check reading a missing field | open | 2026-12-22 |
+| [kubeedge/website#928](https://github.com/kubeedge/website/pull/928) | docs: fix collectCycle and reportCycle in the Device sample | open | 2026-12-22 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | open | 2026-12-13 |
+| [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | open | 2026-12-22 |
+| [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | open | 2026-12-22 |
 | [kubernetes-sigs/kind#4329](https://github.com/kubernetes-sigs/kind/pull/4329) | docs: note hostUsers false limitation in rootless | open | 2026-12-15 |
 | [kubernetes-sigs/kubespray#13877](https://github.com/kubernetes-sigs/kubespray/pull/13877) | Fix no_proxy failing for uncached hosts excluded by --limit | open | 2026-12-14 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
+| [kubescape/kubescape#7217](https://github.com/kubescape/kubescape/pull/7217) | docs: merge the two --watch rows in the scan flags table | open | 2026-12-22 |
 | [kubevela/kubevela#8018](https://github.com/kubevela/kubevela/pull/8018) | Fix: apply parameter-comparing upgrade rules in vela def test | open | 2026-12-14 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | open | 2026-12-20 |
 | [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | open | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4391](https://github.com/kubevirt/containerized-data-importer/pull/4391) | Fix bazel builds from a git worktree | open | 2026-12-14 |
 | [kubevirt/kubevirt#20328](https://github.com/kubevirt/kubevirt/pull/20328) | tests: separate USB input defaults from s390x runtime defaults | open | 2026-12-11 |
-| [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | open | 2026-12-14 |
+| [litmuschaos/litmus#5805](https://github.com/litmuschaos/litmus/pull/5805) | fix(chaoscenter): write k8s probe resourceNames to the manifest | open | 2026-12-22 |
+| [litmuschaos/litmus#5806](https://github.com/litmuschaos/litmus/pull/5806) | fix(chaoscenter): write HTTP probe initialDelay to the manifest | open | 2026-12-22 |
+| [litmuschaos/litmus-docs#468](https://github.com/litmuschaos/litmus-docs/pull/468) | docs: use litmusctl upgrade chaos-infra in the upgrade guide | open | 2026-12-22 |
+| [litmuschaos/litmus-docs#469](https://github.com/litmuschaos/litmus-docs/pull/469) | docs: remove responseTimeout from the httpProbe docs | open | 2026-12-22 |
 | [open-telemetry/opentelemetry-collector-contrib#54380](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54380) | [receiver/hostmetrics] Filter unsupported metrics on NetBSD in TestGatherMetrics_EndToEnd | open | 2026-12-13 |
 | [open-telemetry/opentelemetry-kotlin#2058](https://github.com/open-telemetry/opentelemetry-kotlin/pull/2058) | docs: correct inaccurate statements and end sample spans in finally | open | 2026-12-21 |
+| [openkruise/openkruise.io#442](https://github.com/openkruise/openkruise.io/pull/442) | docs: correct the ResourcesDeletionProtection default to false | open | 2026-12-22 |
+| [prometheus/prometheus#20995](https://github.com/prometheus/prometheus/pull/20995) | docs: clarify unknown state values on the targets API | open | 2026-12-22 |
+| [prometheus/prometheus#20996](https://github.com/prometheus/prometheus/pull/20996) | docs: anchored increase is an integer only for integer samples | open | 2026-12-22 |
+| [prometheus/prometheus#20997](https://github.com/prometheus/prometheus/pull/20997) | docs: document histogram in exp_samples of promtool rule tests | open | 2026-12-22 |
+| [prometheus/prometheus#20998](https://github.com/prometheus/prometheus/pull/20998) | promtool: list promql-binop-fill-modifiers in help | open | 2026-12-22 |
 | [tektoncd/dashboard#5452](https://github.com/tektoncd/dashboard/pull/5452) | Do not log errors when Tekton Triggers is not installed | open | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | open | 2026-12-13 |
+| [volcano-sh/volcano#6609](https://github.com/volcano-sh/volcano/pull/6609) | docs: fix guarantee in the DRA quota Queue examples | open | 2026-12-22 |
+| [volcano-sh/volcano#6610](https://github.com/volcano-sh/volcano/pull/6610) | docs: move spec out of metadata in nodegroup Queue examples | open | 2026-12-22 |
+| [volcano-sh/volcano#6611](https://github.com/volcano-sh/volcano/pull/6611) | docs: fix events field in the job policy example | open | 2026-12-22 |
+| [volcano-sh/volcano#6612](https://github.com/volcano-sh/volcano/pull/6612) | docs: move imagePullPolicy to the container in job TTL | open | 2026-12-22 |
+| [volcano-sh/volcano#6613](https://github.com/volcano-sh/volcano/pull/6613) | docs: fix wildcard and logging in resource-strategy-fit guide | open | 2026-12-22 |
+| [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | open | 2026-12-22 |
 
 ## Draft (1)
 
