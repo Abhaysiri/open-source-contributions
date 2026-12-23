@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checked every 12 hours by GitHub Actions.
 
-**27** merged · **31** in review · **126** open · **2** draft
+**36** merged · **35** in review · **113** open · **8** draft
 
-## Merged (27)
+## Merged (36)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -13,12 +13,19 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [CanastaWiki/Canasta-CLI#2820](https://github.com/CanastaWiki/Canasta-CLI/pull/2820) | Show hyphenated commands as typed in the command reference | merged | 2026-12-23 |
 | [cert-manager/cert-manager#9649](https://github.com/cert-manager/cert-manager/pull/9649) | Add baseline unit tests for issue #9639 | merged | 2026-11-24 |
 | [cert-manager/cert-manager#9674](https://github.com/cert-manager/cert-manager/pull/9674) | Add trigger policy unit tests for ARI with renewal windows (#9639) | merged | 2026-12-03 |
+| [GoogleChromeLabs/fedcm-demo#77](https://github.com/GoogleChromeLabs/fedcm-demo/pull/77) | Escape the hyphen in the IdP username pattern | merged | 2026-12-22 |
+| [GoogleChromeLabs/fedcm-demo#78](https://github.com/GoogleChromeLabs/fedcm-demo/pull/78) | Render client.js with the real origins | merged | 2026-12-22 |
 | [HSF/phoenix#1203](https://github.com/HSF/phoenix/pull/1203) | docs: add GitHub issue templates | merged | 2026-12-22 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/kubespray#13876](https://github.com/kubernetes-sigs/kubespray/pull/13876) | Fix nameserver assert failing with --tags=asserts | merged | 2026-12-14 |
 | [kubernetes-sigs/kubespray#13907](https://github.com/kubernetes-sigs/kubespray/pull/13907) | CI: reset the same nodes that the recovery inventory marks as broken | merged | 2026-12-22 |
 | [kubernetes-sigs/kueue#21024](https://github.com/kubernetes-sigs/kueue/pull/21024) | Docs: update elastic workload limitations for flavor change from zero and TAS | merged | 2026-12-11 |
 | [kubescape/kubescape#6851](https://github.com/kubescape/kubescape/pull/6851) | fix(opaprocessor): mask secret flag values that start with a dash | merged | 2026-12-16 |
+| [kubescape/kubescape#7217](https://github.com/kubescape/kubescape/pull/7217) | docs: merge the two --watch rows in the scan flags table | merged | 2026-12-22 |
+| [kubescape/kubescape#7236](https://github.com/kubescape/kubescape/pull/7236) | docs: list the environment variables the CLI reads | merged | 2026-12-22 |
+| [kubescape/kubescape#7237](https://github.com/kubescape/kubescape/pull/7237) | docs(httphandler): DELETE /v1/results needs an id or all=true | merged | 2026-12-22 |
+| [kubescape/kubescape#7238](https://github.com/kubescape/kubescape/pull/7238) | docs(httphandler): send the API token in the examples | merged | 2026-12-22 |
+| [kubescape/kubescape#7248](https://github.com/kubescape/kubescape/pull/7248) | docs(exceptions): label values support regex | merged | 2026-12-23 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
 | [NVIDIA/cudaq-pulse#930](https://github.com/NVIDIA/cudaq-pulse/pull/930) | docs: export and document CallRecord on Simulation API page | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
@@ -32,11 +39,13 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [oras-project/oras-www#779](https://github.com/oras-project/oras-www/pull/779) | docs(blog): move artifacts into an air-gapped environment with ORAS CLI v1.5.0 | merged | 2026-12-21 |
 | [oras-project/oras-www#780](https://github.com/oras-project/oras-www/pull/780) | docs(blog): choose TLS key exchanges, including post-quantum, with ORAS CLI v1.5.0 | merged | 2026-12-21 |
 | [passagemath/passagemath#3144](https://github.com/passagemath/passagemath/pull/3144) | MPolynomialIdeal.groebner_basis: Add algorithm='grobx' | merged | 2026-12-03 |
+| [prometheus/prometheus#20998](https://github.com/prometheus/prometheus/pull/20998) | promtool: list promql-binop-fill-modifiers in help | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17788](https://github.com/stdlib-js/stdlib/pull/17788) | fix: ensure correct rounding of the running sum | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17825](https://github.com/stdlib-js/stdlib/pull/17825) | fix: preserve direction in `dstructs/doubly-linked-list` iterators | merged | 2026-12-22 |
+| [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (31)
+## In review (35)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -71,14 +80,16 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
 | [tikv/tikv#20528](https://github.com/tikv/tikv/pull/20528) | gc_worker, raftstore: stop GcKeys from racing snapshot apply | approved | 2026-12-22 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
+| [vitessio/vitess#22616](https://github.com/vitessio/vitess/pull/22616) | vtgate: wait for all streams before a merge sort returns | in review | 2026-12-22 |
+| [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: don't panic when a multi-tenant switch can't reload its state | in review | 2026-12-23 |
+| [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | in review | 2026-12-23 |
+| [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
 
-## Open (126)
+## Open (113)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
 | [chaoss/CollectOSS#662](https://github.com/chaoss/CollectOSS/pull/662) | Insert rows in a fixed order in bulk_insert_dicts | open | 2026-12-22 |
-| [GoogleChromeLabs/fedcm-demo#77](https://github.com/GoogleChromeLabs/fedcm-demo/pull/77) | Escape the hyphen in the IdP username pattern | open | 2026-12-22 |
-| [GoogleChromeLabs/fedcm-demo#78](https://github.com/GoogleChromeLabs/fedcm-demo/pull/78) | Render client.js with the real origins | open | 2026-12-22 |
 | [GoogleChromeLabs/webmcp-tools#749](https://github.com/GoogleChromeLabs/webmcp-tools/pull/749) | fix: report a failure when there is no pizza topping to remove | open | 2026-12-22 |
 | [HSF/phoenix#1201](https://github.com/HSF/phoenix/pull/1201) | fix(ui-components): leave screenshot mode when fullscreen is unavailable | open | 2026-12-22 |
 | [HSF/phoenix#1204](https://github.com/HSF/phoenix/pull/1204) | fix(event-display): scale the length of calo cells instead of moving them | open | 2026-12-22 |
@@ -128,11 +139,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [kubernetes-sigs/kubespray#13906](https://github.com/kubernetes-sigs/kubespray/pull/13906) | CI: run the Vagrant test cases against the Vagrant inventory | open | 2026-12-22 |
 | [kubernetes/cloud-provider-vsphere#1988](https://github.com/kubernetes/cloud-provider-vsphere/pull/1988) | Verify the vCenter certificate in the release examples | open | 2026-12-22 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
-| [kubescape/kubescape#7217](https://github.com/kubescape/kubescape/pull/7217) | docs: merge the two --watch rows in the scan flags table | open | 2026-12-22 |
-| [kubescape/kubescape#7236](https://github.com/kubescape/kubescape/pull/7236) | docs: list the environment variables the CLI reads | open | 2026-12-22 |
-| [kubescape/kubescape#7237](https://github.com/kubescape/kubescape/pull/7237) | docs(httphandler): DELETE /v1/results needs an id or all=true | open | 2026-12-22 |
-| [kubescape/kubescape#7238](https://github.com/kubescape/kubescape/pull/7238) | docs(httphandler): send the API token in the examples | open | 2026-12-22 |
-| [kubescape/kubescape#7248](https://github.com/kubescape/kubescape/pull/7248) | docs(exceptions): label values support regex | open | 2026-12-23 |
 | [kubevela/kubevela#8018](https://github.com/kubevela/kubevela/pull/8018) | Fix: apply parameter-comparing upgrade rules in vela def test | open | 2026-12-14 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | open | 2026-12-20 |
 | [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | open | 2026-12-14 |
@@ -172,7 +178,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [prometheus/prometheus#20995](https://github.com/prometheus/prometheus/pull/20995) | docs: clarify unknown state values on the targets API | open | 2026-12-22 |
 | [prometheus/prometheus#20996](https://github.com/prometheus/prometheus/pull/20996) | docs: anchored increase is an integer only for integer samples | open | 2026-12-22 |
 | [prometheus/prometheus#20997](https://github.com/prometheus/prometheus/pull/20997) | docs: document histogram in exp_samples of promtool rule tests | open | 2026-12-22 |
-| [prometheus/prometheus#20998](https://github.com/prometheus/prometheus/pull/20998) | promtool: list promql-binop-fill-modifiers in help | open | 2026-12-22 |
 | [prometheus/prometheus#21003](https://github.com/prometheus/prometheus/pull/21003) | config: return an error for an empty alertmanagers entry | open | 2026-12-23 |
 | [prometheus/prometheus#21004](https://github.com/prometheus/prometheus/pull/21004) | discovery/aws: reject empty filter entries | open | 2026-12-23 |
 | [prometheus/prometheus#21005](https://github.com/prometheus/prometheus/pull/21005) | promql: report line and column in duration expression errors | open | 2026-12-23 |
@@ -187,25 +192,26 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checke
 | [service-mesh-performance/service-mesh-performance#485](https://github.com/service-mesh-performance/service-mesh-performance/pull/485) | [Site] Remove the card for the deleted community group | open | 2026-12-23 |
 | [service-mesh-performance/service-mesh-performance#486](https://github.com/service-mesh-performance/service-mesh-performance/pull/486) | [Spec] Add fields for the EgressGateway, CPU, Memory and Swap messages | open | 2026-12-23 |
 | [stdlib-js/stdlib#17827](https://github.com/stdlib-js/stdlib/pull/17827) | docs: fix incorrect outputs and broken examples | open | 2026-12-22 |
-| [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | open | 2026-12-23 |
 | [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | open | 2026-12-23 |
 | [stdlib-js/stdlib#17838](https://github.com/stdlib-js/stdlib/pull/17838) | fix: handle small and negative decimals in `string/num2words` | open | 2026-12-23 |
 | [tektoncd/dashboard#5452](https://github.com/tektoncd/dashboard/pull/5452) | Do not log errors when Tekton Triggers is not installed | open | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | open | 2026-12-13 |
-| [vitessio/vitess#22616](https://github.com/vitessio/vitess/pull/22616) | vtgate: wait for all streams before a merge sort returns | open | 2026-12-22 |
-| [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: don't panic when a multi-tenant switch can't reload its state | open | 2026-12-23 |
-| [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | open | 2026-12-23 |
 | [volcano-sh/volcano#6609](https://github.com/volcano-sh/volcano/pull/6609) | docs: fix guarantee in the DRA quota Queue examples | open | 2026-12-22 |
 | [volcano-sh/volcano#6610](https://github.com/volcano-sh/volcano/pull/6610) | docs: move spec out of metadata in nodegroup Queue examples | open | 2026-12-22 |
 | [volcano-sh/volcano#6611](https://github.com/volcano-sh/volcano/pull/6611) | docs: fix events field in the job policy example | open | 2026-12-22 |
 | [volcano-sh/volcano#6612](https://github.com/volcano-sh/volcano/pull/6612) | docs: move imagePullPolicy to the container in job TTL | open | 2026-12-22 |
 | [volcano-sh/volcano#6613](https://github.com/volcano-sh/volcano/pull/6613) | docs: fix wildcard and logging in resource-strategy-fit guide | open | 2026-12-22 |
 | [volcano-sh/volcano#6627](https://github.com/volcano-sh/volcano/pull/6627) | fix: embed the time zone database for CronJob timeZone | open | 2026-12-23 |
-| [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | open | 2026-12-22 |
 
-## Draft (2)
+## Draft (8)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
+| [kubernetes-sigs/prow#1148](https://github.com/kubernetes-sigs/prow/pull/1148) | deck: do not change the job config on latest configuration reruns, and set the is-optional label | draft | 2026-12-23 |
+| [kubevirt/application-aware-quota#234](https://github.com/kubevirt/application-aware-quota/pull/234) | aaq-controller: do not panic when a VMI has no source launcher pod | draft | 2026-12-23 |
+| [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): add accessible names to object field add and expand buttons | draft | 2026-12-23 |
+| [meshery/meshery#26534](https://github.com/meshery/meshery/pull/26534) | [mesheryctl] Check --qps and --concurrent-requests before contacting the server in perf apply | draft | 2026-12-23 |
+| [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details button after its result | draft | 2026-12-23 |
+| [meshery/meshery-operator#1027](https://github.com/meshery/meshery-operator/pull/1027) | [Controllers] Drop the Processing condition that never cleared | draft | 2026-12-23 |
 | [meshery/meshkit#1369](https://github.com/meshery/meshkit/pull/1369) | [utils] Do not leave a partial file behind when DownloadFile fails | draft | 2026-12-22 |
 | [OneBusAway/maglev#2535](https://github.com/OneBusAway/maglev/pull/2535) | Fix load test README commands and k6 link | draft | 2026-12-22 |
