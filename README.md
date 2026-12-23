@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-23 08:18 UTC; checked every 12 hours by GitHub Actions.
 
-**25** merged · **31** in review · **125** open · **2** draft
+**27** merged · **31** in review · **126** open · **2** draft
 
-## Merged (25)
+## Merged (27)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [HSF/phoenix#1203](https://github.com/HSF/phoenix/pull/1203) | docs: add GitHub issue templates | merged | 2026-12-22 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/kubespray#13876](https://github.com/kubernetes-sigs/kubespray/pull/13876) | Fix nameserver assert failing with --tags=asserts | merged | 2026-12-14 |
+| [kubernetes-sigs/kubespray#13907](https://github.com/kubernetes-sigs/kubespray/pull/13907) | CI: reset the same nodes that the recovery inventory marks as broken | merged | 2026-12-22 |
 | [kubernetes-sigs/kueue#21024](https://github.com/kubernetes-sigs/kueue/pull/21024) | Docs: update elastic workload limitations for flavor change from zero and TAS | merged | 2026-12-11 |
 | [kubescape/kubescape#6851](https://github.com/kubescape/kubescape/pull/6851) | fix(opaprocessor): mask secret flag values that start with a dash | merged | 2026-12-16 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
@@ -23,6 +24,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#932](https://github.com/NVIDIA/cudaq-pulse/pull/932) | fix: report gaussian_square width and Time sigma errors in kernel units | merged | 2026-12-11 |
 | [OneBusAway/vehicle-positions#1238](https://github.com/OneBusAway/vehicle-positions/pull/1238) | Send an alert once when Retry all finds two failed posts | merged | 2026-12-22 |
+| [OneBusAway/vehicle-positions#1240](https://github.com/OneBusAway/vehicle-positions/pull/1240) | Refuse alert retries when no webhook is set | merged | 2026-12-22 |
 | [open-telemetry/community#3927](https://github.com/open-telemetry/community/pull/3927) | docs: update archived open-telemetry/oteps links in security-semconv | merged | 2026-12-13 |
 | [open-telemetry/opentelemetry-operator#6053](https://github.com/open-telemetry/opentelemetry-operator/pull/6053) | Start the operator when the TargetAllocator CRD is not installed | merged | 2026-12-14 |
 | [oras-project/oras-www#776](https://github.com/oras-project/oras-www/pull/776) | docs: fix the error handling and add details in the Go scripting guide | merged | 2026-12-21 |
@@ -45,6 +47,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [cozystack/cozystack#5702](https://github.com/cozystack/cozystack/pull/5702) | fix(virtual-machine): refuse a golden image whose PVC is Lost | in review | 2026-12-14 |
 | [cozystack/cozystack#5706](https://github.com/cozystack/cozystack/pull/5706) | fix(api): make the cluster admin group configurable | in review | 2026-12-14 |
 | [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
+| [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
@@ -61,7 +64,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
-| [OneBusAway/vehicle-positions#1240](https://github.com/OneBusAway/vehicle-positions/pull/1240) | Refuse alert retries when no webhook is set | in review | 2026-12-22 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [oras-project/oras-www#778](https://github.com/oras-project/oras-www/pull/778) | docs: add multi-repository backup and restore to the 1.5 guide | in review | 2026-12-21 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
@@ -70,7 +72,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [tikv/tikv#20528](https://github.com/tikv/tikv/pull/20528) | gc_worker, raftstore: stop GcKeys from racing snapshot apply | approved | 2026-12-22 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
 
-## Open (125)
+## Open (126)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -87,9 +89,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [karmada-io/karmada#8218](https://github.com/karmada-io/karmada/pull/8218) | fix UnitedDeployment health check reading a missing field | open | 2026-12-22 |
 | [karmada-io/karmada#8228](https://github.com/karmada-io/karmada/pull/8228) | fix Lua globals leaking between pooled interpreter states | open | 2026-12-23 |
 | [karmada-io/karmada#8229](https://github.com/karmada-io/karmada/pull/8229) | docs: sync image defaults in the Helm chart README with values.yaml | open | 2026-12-23 |
+| [karmada-io/karmada#8230](https://github.com/karmada-io/karmada/pull/8230) | karmadactl: do not promote dependencies when -o is set | open | 2026-12-23 |
+| [karmada-io/karmada#8231](https://github.com/karmada-io/karmada/pull/8231) | interpreter: complete a RayJob only when all clusters are done | open | 2026-12-23 |
 | [konveyor/agentic-controller#401](https://github.com/konveyor/agentic-controller/pull/401) | :bug: Drop a trailing remark from a plan's verification command | open | 2026-12-23 |
 | [kubearmor/KubeArmor#3155](https://github.com/kubearmor/KubeArmor/pull/3155) | fix(feeder): honor path and recursive in host syscall matchPaths rules | open | 2026-12-22 |
-| [kubearmor/KubeArmor#3156](https://github.com/kubearmor/KubeArmor/pull/3156) | fix(feeder): use node policy mode for host process matchPatterns | open | 2026-12-22 |
 | [kubearmor/KubeArmor#3156](https://github.com/kubearmor/KubeArmor/pull/3156) | fix(feeder): use node policy mode for host process matchPatterns | open | 2026-12-22 |
 | [kubearmor/KubeArmor#3157](https://github.com/kubearmor/KubeArmor/pull/3157) | fix(core): inherit spec severity, message and tags in non-k8s syscall rules | open | 2026-12-22 |
 | [kubearmor/KubeArmor#3158](https://github.com/kubearmor/KubeArmor/pull/3158) | docs(examples): restore YAML indentation in vagrant-selinux host policies | open | 2026-12-22 |
@@ -119,12 +122,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | open | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9834](https://github.com/kubernetes-sigs/headlamp/pull/9834) | build: Honor image variables in the image:build script | open | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9840](https://github.com/kubernetes-sigs/headlamp/pull/9840) | docs: development: Use http for the local server URL | open | 2026-12-23 |
-| [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | open | 2026-12-23 |
 | [kubernetes-sigs/kind#4329](https://github.com/kubernetes-sigs/kind/pull/4329) | docs: note hostUsers false limitation in rootless | open | 2026-12-15 |
 | [kubernetes-sigs/kubespray#13877](https://github.com/kubernetes-sigs/kubespray/pull/13877) | Fix no_proxy failing for uncached hosts excluded by --limit | open | 2026-12-14 |
 | [kubernetes-sigs/kubespray#13905](https://github.com/kubernetes-sigs/kubespray/pull/13905) | Stop apt-daily-upgrade.timer with ubuntu_stop_unattended_upgrades | open | 2026-12-22 |
 | [kubernetes-sigs/kubespray#13906](https://github.com/kubernetes-sigs/kubespray/pull/13906) | CI: run the Vagrant test cases against the Vagrant inventory | open | 2026-12-22 |
-| [kubernetes-sigs/kubespray#13907](https://github.com/kubernetes-sigs/kubespray/pull/13907) | CI: reset the same nodes that the recovery inventory marks as broken | open | 2026-12-22 |
 | [kubernetes/cloud-provider-vsphere#1988](https://github.com/kubernetes/cloud-provider-vsphere/pull/1988) | Verify the vCenter certificate in the release examples | open | 2026-12-22 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
 | [kubescape/kubescape#7217](https://github.com/kubescape/kubescape/pull/7217) | docs: merge the two --watch rows in the scan flags table | open | 2026-12-22 |
@@ -140,6 +141,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [kubevirt/kubevirt#20507](https://github.com/kubevirt/kubevirt/pull/20507) | tests: wait for the replacement virt-handler pod after a restart | open | 2026-12-22 |
 | [kubevirt/kubevirt#20508](https://github.com/kubevirt/kubevirt/pull/20508) | tests: remove the race from the repeated eviction test | open | 2026-12-22 |
 | [kubevirt/kubevirt#20509](https://github.com/kubevirt/kubevirt/pull/20509) | virt-handler: skip the KSM node patch when nothing changed | open | 2026-12-22 |
+| [kyverno/sdk#199](https://github.com/kyverno/sdk/pull/199) | fix: do not set the weekday in time.toCron | open | 2026-12-23 |
 | [litmuschaos/litmus#5805](https://github.com/litmuschaos/litmus/pull/5805) | fix(chaoscenter): write k8s probe resourceNames to the manifest | open | 2026-12-22 |
 | [litmuschaos/litmus#5806](https://github.com/litmuschaos/litmus/pull/5806) | fix(chaoscenter): write HTTP probe initialDelay to the manifest | open | 2026-12-22 |
 | [litmuschaos/litmus#5810](https://github.com/litmuschaos/litmus/pull/5810) | fix(chaoscenter): return contentType, body and bodyPath of POST HTTP probes | open | 2026-12-22 |
@@ -151,6 +153,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 05:59 UTC; checke
 | [litmuschaos/litmus#5818](https://github.com/litmuschaos/litmus/pull/5818) | docs: list Docker in the SETUP.md prerequisites | open | 2026-12-23 |
 | [litmuschaos/litmus#5819](https://github.com/litmuschaos/litmus/pull/5819) | fix: compare list and object values in event-tracker conditions | open | 2026-12-23 |
 | [litmuschaos/litmus#5820](https://github.com/litmuschaos/litmus/pull/5820) | fix: recognize the GitOps Disabled reply in event-tracker | open | 2026-12-23 |
+| [litmuschaos/litmus#5821](https://github.com/litmuschaos/litmus/pull/5821) | fix: return an error when updating a missing environment | open | 2026-12-23 |
 | [litmuschaos/litmus-docs#468](https://github.com/litmuschaos/litmus-docs/pull/468) | docs: use litmusctl upgrade chaos-infra in the upgrade guide | open | 2026-12-22 |
 | [litmuschaos/litmus-docs#469](https://github.com/litmuschaos/litmus-docs/pull/469) | docs: remove responseTimeout from the httpProbe docs | open | 2026-12-22 |
 | [litmuschaos/litmus-docs#473](https://github.com/litmuschaos/litmus-docs/pull/473) | docs: fix the kubectl delete commands in the uninstall guide | open | 2026-12-22 |
