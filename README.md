@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checked every 12 hours by GitHub Actions.
 
-**36** merged · **35** in review · **113** open · **8** draft
+**38** merged · **36** in review · **110** open · **8** draft
 
-## Merged (36)
+## Merged (38)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [kubescape/kubescape#7237](https://github.com/kubescape/kubescape/pull/7237) | docs(httphandler): DELETE /v1/results needs an id or all=true | merged | 2026-12-22 |
 | [kubescape/kubescape#7238](https://github.com/kubescape/kubescape/pull/7238) | docs(httphandler): send the API token in the examples | merged | 2026-12-22 |
 | [kubescape/kubescape#7248](https://github.com/kubescape/kubescape/pull/7248) | docs(exceptions): label values support regex | merged | 2026-12-23 |
+| [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
 | [NVIDIA/cudaq-pulse#930](https://github.com/NVIDIA/cudaq-pulse/pull/930) | docs: export and document CallRecord on Simulation API page | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
@@ -40,12 +41,13 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [oras-project/oras-www#780](https://github.com/oras-project/oras-www/pull/780) | docs(blog): choose TLS key exchanges, including post-quantum, with ORAS CLI v1.5.0 | merged | 2026-12-21 |
 | [passagemath/passagemath#3144](https://github.com/passagemath/passagemath/pull/3144) | MPolynomialIdeal.groebner_basis: Add algorithm='grobx' | merged | 2026-12-03 |
 | [prometheus/prometheus#20998](https://github.com/prometheus/prometheus/pull/20998) | promtool: list promql-binop-fill-modifiers in help | merged | 2026-12-22 |
+| [prometheus/prometheus#21004](https://github.com/prometheus/prometheus/pull/21004) | discovery/aws: reject empty filter entries | merged | 2026-12-23 |
 | [stdlib-js/stdlib#17788](https://github.com/stdlib-js/stdlib/pull/17788) | fix: ensure correct rounding of the running sum | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17825](https://github.com/stdlib-js/stdlib/pull/17825) | fix: preserve direction in `dstructs/doubly-linked-list` iterators | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (35)
+## In review (36)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -57,6 +59,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [cozystack/cozystack#5706](https://github.com/cozystack/cozystack/pull/5706) | fix(api): make the cluster admin group configurable | in review | 2026-12-14 |
 | [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
+| [kubernetes-sigs/kubespray#13906](https://github.com/kubernetes-sigs/kubespray/pull/13906) | CI: run the Vagrant test cases against the Vagrant inventory | in review | 2026-12-22 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
@@ -85,7 +88,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | in review | 2026-12-23 |
 | [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
 
-## Open (113)
+## Open (110)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -136,11 +139,9 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [kubernetes-sigs/kind#4329](https://github.com/kubernetes-sigs/kind/pull/4329) | docs: note hostUsers false limitation in rootless | open | 2026-12-15 |
 | [kubernetes-sigs/kubespray#13877](https://github.com/kubernetes-sigs/kubespray/pull/13877) | Fix no_proxy failing for uncached hosts excluded by --limit | open | 2026-12-14 |
 | [kubernetes-sigs/kubespray#13905](https://github.com/kubernetes-sigs/kubespray/pull/13905) | Stop apt-daily-upgrade.timer with ubuntu_stop_unattended_upgrades | open | 2026-12-22 |
-| [kubernetes-sigs/kubespray#13906](https://github.com/kubernetes-sigs/kubespray/pull/13906) | CI: run the Vagrant test cases against the Vagrant inventory | open | 2026-12-22 |
 | [kubernetes/cloud-provider-vsphere#1988](https://github.com/kubernetes/cloud-provider-vsphere/pull/1988) | Verify the vCenter certificate in the release examples | open | 2026-12-22 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
 | [kubevela/kubevela#8018](https://github.com/kubevela/kubevela/pull/8018) | Fix: apply parameter-comparing upgrade rules in vela def test | open | 2026-12-14 |
-| [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | open | 2026-12-20 |
 | [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | open | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4391](https://github.com/kubevirt/containerized-data-importer/pull/4391) | Fix bazel builds from a git worktree | open | 2026-12-14 |
 | [kubevirt/kubevirt#20328](https://github.com/kubevirt/kubevirt/pull/20328) | tests: separate USB input defaults from s390x runtime defaults | open | 2026-12-11 |
@@ -179,7 +180,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-23 18:59 UTC; checke
 | [prometheus/prometheus#20996](https://github.com/prometheus/prometheus/pull/20996) | docs: anchored increase is an integer only for integer samples | open | 2026-12-22 |
 | [prometheus/prometheus#20997](https://github.com/prometheus/prometheus/pull/20997) | docs: document histogram in exp_samples of promtool rule tests | open | 2026-12-22 |
 | [prometheus/prometheus#21003](https://github.com/prometheus/prometheus/pull/21003) | config: return an error for an empty alertmanagers entry | open | 2026-12-23 |
-| [prometheus/prometheus#21004](https://github.com/prometheus/prometheus/pull/21004) | discovery/aws: reject empty filter entries | open | 2026-12-23 |
 | [prometheus/prometheus#21005](https://github.com/prometheus/prometheus/pull/21005) | promql: report line and column in duration expression errors | open | 2026-12-23 |
 | [rucio/webui#916](https://github.com/rucio/webui/pull/916) | fix(gateway): let endpoints report their own errors for #915 | open | 2026-12-22 |
 | [service-mesh-performance/service-mesh-performance#474](https://github.com/service-mesh-performance/service-mesh-performance/pull/474) | [Dashboard] read camelCase keys from the performance API | open | 2026-12-22 |
