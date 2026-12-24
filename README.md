@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:59 UTC; checked every 12 hours by GitHub Actions.
 
-**38** merged · **36** in review · **110** open · **8** draft
+**38** merged · **37** in review · **109** open · **8** draft
 
 ## Merged (38)
 
@@ -47,7 +47,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (36)
+## In review (37)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checke
 | [cozystack/cozystack#5706](https://github.com/cozystack/cozystack/pull/5706) | fix(api): make the cluster admin group configurable | in review | 2026-12-14 |
 | [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
+| [kubernetes-sigs/kubespray#13905](https://github.com/kubernetes-sigs/kubespray/pull/13905) | Stop apt-daily-upgrade.timer with ubuntu_stop_unattended_upgrades | in review | 2026-12-22 |
 | [kubernetes-sigs/kubespray#13906](https://github.com/kubernetes-sigs/kubespray/pull/13906) | CI: run the Vagrant test cases against the Vagrant inventory | in review | 2026-12-22 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
@@ -88,7 +89,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checke
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | in review | 2026-12-23 |
 | [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
 
-## Open (110)
+## Open (109)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -138,7 +139,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 06:02 UTC; checke
 | [kubernetes-sigs/headlamp#9840](https://github.com/kubernetes-sigs/headlamp/pull/9840) | docs: development: Use http for the local server URL | open | 2026-12-23 |
 | [kubernetes-sigs/kind#4329](https://github.com/kubernetes-sigs/kind/pull/4329) | docs: note hostUsers false limitation in rootless | open | 2026-12-15 |
 | [kubernetes-sigs/kubespray#13877](https://github.com/kubernetes-sigs/kubespray/pull/13877) | Fix no_proxy failing for uncached hosts excluded by --limit | open | 2026-12-14 |
-| [kubernetes-sigs/kubespray#13905](https://github.com/kubernetes-sigs/kubespray/pull/13905) | Stop apt-daily-upgrade.timer with ubuntu_stop_unattended_upgrades | open | 2026-12-22 |
 | [kubernetes/cloud-provider-vsphere#1988](https://github.com/kubernetes/cloud-provider-vsphere/pull/1988) | Verify the vCenter certificate in the release examples | open | 2026-12-22 |
 | [kubernetes/minikube#24249](https://github.com/kubernetes/minikube/pull/24249) | qemu, image load: fall back to QMP without pidfile and require running node | open | 2026-12-13 |
 | [kubevela/kubevela#8018](https://github.com/kubevela/kubevela/pull/8018) | Fix: apply parameter-comparing upgrade rules in vela def test | open | 2026-12-14 |
