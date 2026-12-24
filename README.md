@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-24 20:04 UTC; checked every 12 hours by GitHub Actions.
 
-**42** merged · **39** in review · **161** open · **14** draft
+**45** merged · **33** in review · **166** open · **14** draft
 
-## Merged (42)
+## Merged (45)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -30,6 +30,9 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [kubescape/kubescape#7248](https://github.com/kubescape/kubescape/pull/7248) | docs(exceptions): label values support regex | merged | 2026-12-23 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
+| [meshery/meshery#26777](https://github.com/meshery/meshery/pull/26777) | [Docs] Use existing mesheryctl commands in the code contributor agent guide | merged | 2026-12-24 |
+| [meshery/meshery#26778](https://github.com/meshery/meshery/pull/26778) | [Docs] Use current TypeScript file names in the relationship fixture agent guide | merged | 2026-12-24 |
+| [meshery/meshery#26785](https://github.com/meshery/meshery/pull/26785) | docs: fix the client events route in the server events guide | merged | 2026-12-24 |
 | [NVIDIA/cudaq-pulse#930](https://github.com/NVIDIA/cudaq-pulse/pull/930) | docs: export and document CallRecord on Simulation API page | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#932](https://github.com/NVIDIA/cudaq-pulse/pull/932) | fix: report gaussian_square width and Time sigma errors in kernel units | merged | 2026-12-11 |
@@ -51,15 +54,12 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (39)
+## In review (33)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
 | [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
-| [cozystack/cozystack#5699](https://github.com/cozystack/cozystack/pull/5699) | fix(monitoring): set the Grafana email lookup in the auth section | in review | 2026-12-14 |
-| [cozystack/cozystack#5702](https://github.com/cozystack/cozystack/pull/5702) | fix(virtual-machine): refuse a golden image whose PVC is Lost | in review | 2026-12-14 |
-| [cozystack/cozystack#5706](https://github.com/cozystack/cozystack/pull/5706) | fix(api): make the cluster admin group configurable | in review | 2026-12-14 |
 | [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
@@ -78,9 +78,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | [mesheryctl] Read headers, cookies and contentType from the perf apply test file | in review | 2026-12-24 |
-| [meshery/meshery#26777](https://github.com/meshery/meshery/pull/26777) | [Docs] Use existing mesheryctl commands in the code contributor agent guide | in review | 2026-12-24 |
-| [meshery/meshery#26778](https://github.com/meshery/meshery/pull/26778) | [Docs] Use current TypeScript file names in the relationship fixture agent guide | in review | 2026-12-24 |
-| [meshery/meshery#26785](https://github.com/meshery/meshery/pull/26785) | docs: fix the client events route in the server events guide | approved | 2026-12-24 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [prometheus/prometheus#21003](https://github.com/prometheus/prometheus/pull/21003) | config: return an error for an empty alertmanagers entry | in review | 2026-12-23 |
@@ -95,7 +92,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | in review | 2026-12-23 |
 | [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
 
-## Open (161)
+## Open (166)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -161,10 +158,13 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [kubescape/kubescape#7381](https://github.com/kubescape/kubescape/pull/7381) | docs: update the microservice example for API authentication | open | 2026-12-24 |
 | [kubescape/kubescape#7382](https://github.com/kubescape/kubescape/pull/7382) | docs: fix broken code block in MCP server guide and a dead anchor | open | 2026-12-24 |
 | [kubescape/kubescape#7383](https://github.com/kubescape/kubescape/pull/7383) | docs: correct Go version, version ldflags and make targets in build guide | open | 2026-12-24 |
+| [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): ignore entries that would match everything by mistake | open | 2026-12-24 |
 | [kubescape/kubescape#7394](https://github.com/kubescape/kubescape/pull/7394) | fix(scan): report unknown framework names listed with all | open | 2026-12-24 |
 | [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file on failure | open | 2026-12-24 |
 | [kubescape/kubescape#7398](https://github.com/kubescape/kubescape/pull/7398) | docs(mcp): list paging and filter parameters of MCP tools | open | 2026-12-24 |
 | [kubescape/kubescape#7399](https://github.com/kubescape/kubescape/pull/7399) | docs(cli): document prioritize, vap generate-policy and validate-contract | open | 2026-12-24 |
+| [kubescape/kubescape#7406](https://github.com/kubescape/kubescape/pull/7406) | fix(customrules): reject a CEL policy with a syntax error while loading | open | 2026-12-24 |
+| [kubescape/kubescape#7407](https://github.com/kubescape/kubescape/pull/7407) | fix(printer): add labels to CSV and warn for formats without them | open | 2026-12-24 |
 | [kubevela/kubevela#8018](https://github.com/kubevela/kubevela/pull/8018) | Fix: apply parameter-comparing upgrade rules in vela def test | open | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | open | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4391](https://github.com/kubevirt/containerized-data-importer/pull/4391) | Fix bazel builds from a git worktree | open | 2026-12-14 |
@@ -194,6 +194,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [kubevirt/kubevirt#20585](https://github.com/kubevirt/kubevirt/pull/20585) | virtctl: do not truncate UDP datagrams when port forwarding | open | 2026-12-24 |
 | [kubevirt/kubevirt#20586](https://github.com/kubevirt/kubevirt/pull/20586) | virtctl: accept colon separated MACs in create clone | open | 2026-12-24 |
 | [kubevirt/kubevirt#20587](https://github.com/kubevirt/kubevirt/pull/20587) | virtctl: delete the export only after the last download attempt | open | 2026-12-24 |
+| [kubevirt/kubevirt#20589](https://github.com/kubevirt/kubevirt/pull/20589) | export: apply the TTL without an exporter pod | open | 2026-12-24 |
 | [kyverno/sdk#199](https://github.com/kyverno/sdk/pull/199) | fix: do not set the weekday in time.toCron | open | 2026-12-23 |
 | [litmuschaos/litmus#5805](https://github.com/litmuschaos/litmus/pull/5805) | fix(chaoscenter): write k8s probe resourceNames to the manifest | open | 2026-12-22 |
 | [litmuschaos/litmus#5806](https://github.com/litmuschaos/litmus/pull/5806) | fix(chaoscenter): write HTTP probe initialDelay to the manifest | open | 2026-12-22 |
@@ -249,6 +250,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 | [stdlib-js/stdlib#17827](https://github.com/stdlib-js/stdlib/pull/17827) | docs: fix incorrect outputs and broken examples | open | 2026-12-22 |
 | [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | open | 2026-12-23 |
 | [stdlib-js/stdlib#17838](https://github.com/stdlib-js/stdlib/pull/17838) | fix: handle small and negative decimals in `string/num2words` | open | 2026-12-23 |
+| [stdlib-js/stdlib#17921](https://github.com/stdlib-js/stdlib/pull/17921) | fix: preserve field assignments after rearranging tuples in `dstructs/named-typed-tuple` | open | 2026-12-24 |
 | [tektoncd/dashboard#5452](https://github.com/tektoncd/dashboard/pull/5452) | Do not log errors when Tekton Triggers is not installed | open | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | open | 2026-12-13 |
 | [volcano-sh/volcano#6609](https://github.com/volcano-sh/volcano/pull/6609) | docs: fix guarantee in the DRA quota Queue examples | open | 2026-12-22 |
@@ -267,7 +269,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 18:44 UTC; checke
 |---|---|---|---|
 | [aces/cbrain-cli#116](https://github.com/aces/cbrain-cli/pull/116) | Honor --json for successful tag operations | draft | 2026-12-24 |
 | [kubernetes-sigs/prow#1148](https://github.com/kubernetes-sigs/prow/pull/1148) | deck: do not change the job config on latest configuration reruns, and set the is-optional label | draft | 2026-12-23 |
-| [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): ignore entries that would match everything by mistake | draft | 2026-12-24 |
+| [kubescape/kubescape#7405](https://github.com/kubescape/kubescape/pull/7405) | fix(printer): keep summaryDetails.controls in the JSON report when empty | draft | 2026-12-24 |
 | [kubevirt/application-aware-quota#234](https://github.com/kubevirt/application-aware-quota/pull/234) | aaq-controller: do not panic when a VMI has no source launcher pod | draft | 2026-12-23 |
 | [kubevirt/kubevirt#20558](https://github.com/kubevirt/kubevirt/pull/20558) | storage: Handle disk sizes that are not whole bytes | draft | 2026-12-24 |
 | [kubevirt/ssp-operator#2072](https://github.com/kubevirt/ssp-operator/pull/2072) | template-validator: handle fractional and unset values in rules | draft | 2026-12-24 |
