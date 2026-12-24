@@ -10,8 +10,7 @@ QUERY = """query($q:String!,$after:String){search(query:$q,type:ISSUE,first:50,a
  issueCount pageInfo{hasNextPage endCursor} nodes{... on PullRequest{
   number title url state isDraft reviewDecision createdAt updatedAt repository{nameWithOwner}
   reviews(first:100){nodes{author{__typename login}}}}}}}"""
-SECTIONS = {"Merged": ["merged"], "In review": ["approved", "changes requested", "in review"],
-            "Open": ["open"], "Draft": ["draft"]}  # closed PRs are hidden
+SECTIONS = {"Merged": ["merged"], "In review": ["approved", "changes requested", "in review"]}  # everything else is hidden
 
 
 def status(pr):
@@ -81,7 +80,7 @@ def selftest():
     assert status({**base, "reviews": {"nodes": [human]}}) == "in review"
     pr = {**base, "repository": {"nameWithOwner": "a/b"}, "number": 1, "url": "u", "title": "x|y", "createdAt": "2026-01-01T"}
     out = render([pr, {**pr, "state": "MERGED"}])
-    assert out.index("## Merged (1)") < out.index("## Open (1)") and "x\\|y" in out
+    assert "## Merged (1)" in out and "## Open" not in out and "x\\|y" in out
     print("ok")
 
 
