@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 AUTHOR = os.environ.get("PR_AUTHOR", "Abhaysiri")
 SINCE = "2026-11-21"
-EXCLUDE = ["sagemath/sage", "systemd/systemd"]
+EXCLUDE = ["sagemath/sage", "systemd/systemd", "cozystack"]  # "owner/name" excludes a repo, bare "owner" a whole org
 QUERY = """query($q:String!,$after:String){search(query:$q,type:ISSUE,first:50,after:$after){
  issueCount pageInfo{hasNextPage endCursor} nodes{... on PullRequest{
   number title url state isDraft reviewDecision createdAt updatedAt repository{nameWithOwner}
@@ -30,7 +30,7 @@ def status(pr):
 
 def fetch():
     prs, after = [], None
-    q = f"is:pr is:public author:{AUTHOR} created:>={SINCE} sort:created-desc" + "".join(f" -repo:{r}" for r in EXCLUDE)
+    q = f"is:pr is:public author:{AUTHOR} created:>={SINCE} sort:created-desc" + "".join(f" -{'repo' if '/' in r else 'org'}:{r}" for r in EXCLUDE)
     while True:
         args = ["gh", "api", "graphql", "-f", f"query={QUERY}", "-f", f"q={q}"]
         if after:
