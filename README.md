@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-24 21:03 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-25 05:58 UTC; checked every 12 hours by GitHub Actions.
 
-**45** merged · **34** in review
+**45** merged · **36** in review
 
 ## Merged (45)
 
@@ -54,7 +54,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 21:03 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (34)
+## In review (36)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -67,6 +67,8 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 21:03 UTC; checke
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | in review | 2026-12-16 |
+| [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): ignore entries that would match everything by mistake | in review | 2026-12-24 |
+| [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
 | [kyverno/website#2385](https://github.com/kyverno/website/pull/2385) | docs: fix the variable name in the vpol-http-get example | approved | 2026-12-22 |
 | [kyverno/website#2386](https://github.com/kyverno/website/pull/2386) | docs: use --context-file in the kyverno apply docs | approved | 2026-12-22 |
@@ -78,7 +80,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-24 21:03 UTC; checke
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | [mesheryctl] Read headers, cookies and contentType from the perf apply test file | in review | 2026-12-24 |
-| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | chore: [Helm] Print only the LoadBalancer address in chart NOTES | in review | 2026-12-24 |
+| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | [Helm] Print only the LoadBalancer address in chart NOTES | in review | 2026-12-24 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [prometheus/prometheus#21003](https://github.com/prometheus/prometheus/pull/21003) | config: return an error for an empty alertmanagers entry | in review | 2026-12-23 |
