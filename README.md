@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-26 05:52 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-26 17:40 UTC; checked every 12 hours by GitHub Actions.
 
-**47** merged · **42** in review
+**48** merged · **46** in review
 
-## Merged (47)
+## Merged (48)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-26 05:52 UTC; checke
 | [kubernetes-sigs/kubespray#13907](https://github.com/kubernetes-sigs/kubespray/pull/13907) | CI: reset the same nodes that the recovery inventory marks as broken | merged | 2026-12-22 |
 | [kubernetes-sigs/kueue#21024](https://github.com/kubernetes-sigs/kueue/pull/21024) | Docs: update elastic workload limitations for flavor change from zero and TAS | merged | 2026-12-11 |
 | [kubescape/kubescape#6851](https://github.com/kubescape/kubescape/pull/6851) | fix(opaprocessor): mask secret flag values that start with a dash | merged | 2026-12-16 |
+| [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | merged | 2026-12-16 |
 | [kubescape/kubescape#7217](https://github.com/kubescape/kubescape/pull/7217) | docs: merge the two --watch rows in the scan flags table | merged | 2026-12-22 |
 | [kubescape/kubescape#7236](https://github.com/kubescape/kubescape/pull/7236) | docs: list the environment variables the CLI reads | merged | 2026-12-22 |
 | [kubescape/kubescape#7237](https://github.com/kubescape/kubescape/pull/7237) | docs(httphandler): DELETE /v1/results needs an id or all=true | merged | 2026-12-22 |
@@ -56,26 +57,29 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-26 05:52 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (42)
+## In review (46)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
 | [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
 | [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
+| [HSF/phoenix#1201](https://github.com/HSF/phoenix/pull/1201) | fix(ui-components): leave screenshot mode when fullscreen is unavailable | approved | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubernetes/minikube#24338](https://github.com/kubernetes/minikube/pull/24338) | start: Mask proxy passwords in the env lines | changes requested | 2026-12-25 |
-| [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | changes requested | 2026-12-16 |
+| [kubernetes/minikube#24350](https://github.com/kubernetes/minikube/pull/24350) | kic: accept lowercase Windows drives and rprivate in --mount-string | in review | 2026-12-26 |
 | [kubescape/kubescape#7381](https://github.com/kubescape/kubescape/pull/7381) | docs: update the microservice example for API authentication | changes requested | 2026-12-24 |
 | [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): ignore entries that would match everything by mistake | changes requested | 2026-12-24 |
 | [kubescape/kubescape#7394](https://github.com/kubescape/kubescape/pull/7394) | fix(scan): report unknown framework names listed with all | changes requested | 2026-12-24 |
 | [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file on failure | changes requested | 2026-12-24 |
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
+| [kubevirt/kubevirt#20605](https://github.com/kubevirt/kubevirt/pull/20605) | virtctl: fix help examples that fail to parse | in review | 2026-12-25 |
+| [kubevirt/kubevirt#20606](https://github.com/kubevirt/kubevirt/pull/20606) | docs: update the passt and macvtap user guide links | in review | 2026-12-25 |
 | [kyverno/website#2385](https://github.com/kyverno/website/pull/2385) | docs: fix the variable name in the vpol-http-get example | approved | 2026-12-22 |
 | [kyverno/website#2386](https://github.com/kyverno/website/pull/2386) | docs: use --context-file in the kyverno apply docs | approved | 2026-12-22 |
 | [kyverno/website#2389](https://github.com/kyverno/website/pull/2389) | docs: use hours in the CEL duration example | approved | 2026-12-22 |
@@ -86,12 +90,13 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-26 05:52 UTC; checke
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | [mesheryctl] Read headers, cookies and contentType from the perf apply test file | in review | 2026-12-24 |
-| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | [Helm] Print only the LoadBalancer address in chart NOTES | in review | 2026-12-24 |
+| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES when LoadBalancer has no address | in review | 2026-12-24 |
 | [meshery/meshery#26852](https://github.com/meshery/meshery/pull/26852) | [Server] Guard typed-nil providers in credentials, contexts and events handlers | in review | 2026-12-25 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [prometheus/prometheus#21003](https://github.com/prometheus/prometheus/pull/21003) | config: return an error for an empty alertmanagers entry | in review | 2026-12-23 |
+| [prometheus/prometheus#21029](https://github.com/prometheus/prometheus/pull/21029) | discovery/aws: apply HTTP client defaults to aws_sd_configs | in review | 2026-12-25 |
 | [StabilityNexus/Gluon-Ergo-UI#159](https://github.com/StabilityNexus/Gluon-Ergo-UI/pull/159) | Show each wallet only its own transaction history | changes requested | 2026-12-24 |
 | [StabilityNexus/StablePay-MerchantDashboard#89](https://github.com/StabilityNexus/StablePay-MerchantDashboard/pull/89) | Stop crashing when the browser blocks site data | changes requested | 2026-12-24 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
