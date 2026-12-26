@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-25 18:43 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-26 05:52 UTC; checked every 12 hours by GitHub Actions.
 
-**47** merged · **41** in review
+**47** merged · **42** in review
 
 ## Merged (47)
 
@@ -56,7 +56,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-25 18:43 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (41)
+## In review (42)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -68,6 +68,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-25 18:43 UTC; checke
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
+| [kubernetes/minikube#24338](https://github.com/kubernetes/minikube/pull/24338) | start: Mask proxy passwords in the env lines | changes requested | 2026-12-25 |
 | [kubescape/kubescape#6852](https://github.com/kubescape/kubescape/pull/6852) | fix(opaprocessor): keep keytool :env and :file references in redacted reports | changes requested | 2026-12-16 |
 | [kubescape/kubescape#7381](https://github.com/kubescape/kubescape/pull/7381) | docs: update the microservice example for API authentication | changes requested | 2026-12-24 |
 | [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): ignore entries that would match everything by mistake | changes requested | 2026-12-24 |
