@@ -1,8 +1,8 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-26 17:40 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-27 05:44 UTC; checked every 12 hours by GitHub Actions.
 
-**48** merged · **46** in review
+**48** merged · **47** in review
 
 ## Merged (48)
 
@@ -57,7 +57,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-26 17:40 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (46)
+## In review (47)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-26 17:40 UTC; checke
 | [StabilityNexus/Gluon-Ergo-UI#159](https://github.com/StabilityNexus/Gluon-Ergo-UI/pull/159) | Show each wallet only its own transaction history | changes requested | 2026-12-24 |
 | [StabilityNexus/StablePay-MerchantDashboard#89](https://github.com/StabilityNexus/StablePay-MerchantDashboard/pull/89) | Stop crashing when the browser blocks site data | changes requested | 2026-12-24 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
+| [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | approved | 2026-12-23 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
