@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checked every 12 hours by GitHub Actions.
 
-**52** merged · **47** in review
+**55** merged · **47** in review
 
-## Merged (52)
+## Merged (55)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 | [CanastaWiki/Canasta-CLI#2820](https://github.com/CanastaWiki/Canasta-CLI/pull/2820) | Show hyphenated commands as typed in the command reference | merged | 2026-12-23 |
 | [cert-manager/cert-manager#9649](https://github.com/cert-manager/cert-manager/pull/9649) | Add baseline unit tests for issue #9639 | merged | 2026-11-24 |
 | [cert-manager/cert-manager#9674](https://github.com/cert-manager/cert-manager/pull/9674) | Add trigger policy unit tests for ARI with renewal windows (#9639) | merged | 2026-12-03 |
+| [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | merged | 2026-12-14 |
 | [GoogleChromeLabs/fedcm-demo#77](https://github.com/GoogleChromeLabs/fedcm-demo/pull/77) | Escape the hyphen in the IdP username pattern | merged | 2026-12-22 |
 | [GoogleChromeLabs/fedcm-demo#78](https://github.com/GoogleChromeLabs/fedcm-demo/pull/78) | Render client.js with the real origins | merged | 2026-12-22 |
 | [HSF/phoenix#1201](https://github.com/HSF/phoenix/pull/1201) | fix(ui-components): leave screenshot mode when fullscreen is unavailable | merged | 2026-12-22 |
@@ -35,6 +36,8 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 | [kubescape/kubescape#7383](https://github.com/kubescape/kubescape/pull/7383) | docs: correct Go version, version ldflags and make targets in build guide | merged | 2026-12-24 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
+| [kubevirt/user-guide#1084](https://github.com/kubevirt/user-guide/pull/1084) | network: document passtBinding as GA in v1.11 | merged | 2026-12-26 |
+| [meshery/meshery#26534](https://github.com/meshery/meshery/pull/26534) | fix(mesheryctl): validate --qps and --concurrent-requests early in perf apply | merged | 2026-12-23 |
 | [meshery/meshery#26777](https://github.com/meshery/meshery/pull/26777) | [Docs] Use existing mesheryctl commands in the code contributor agent guide | merged | 2026-12-24 |
 | [meshery/meshery#26778](https://github.com/meshery/meshery/pull/26778) | [Docs] Use current TypeScript file names in the relationship fixture agent guide | merged | 2026-12-24 |
 | [meshery/meshery#26785](https://github.com/meshery/meshery/pull/26785) | docs: fix the client events route in the server events guide | merged | 2026-12-24 |
@@ -67,7 +70,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 |---|---|---|---|
 | [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
-| [crossplane/upjet#841](https://github.com/crossplane/upjet/pull/841) | Keep hyphenated words in field descriptions from tfplugindocs docs | changes requested | 2026-12-14 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
@@ -83,7 +85,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
 | [kubevirt/kubevirt#20605](https://github.com/kubevirt/kubevirt/pull/20605) | virtctl: fix help examples that fail to parse | in review | 2026-12-25 |
 | [kubevirt/kubevirt#20606](https://github.com/kubevirt/kubevirt/pull/20606) | docs: update the passt and macvtap user guide links | in review | 2026-12-25 |
-| [kubevirt/user-guide#1084](https://github.com/kubevirt/user-guide/pull/1084) | network: document passtBinding as GA in v1.11 | in review | 2026-12-26 |
 | [kyverno/website#2385](https://github.com/kyverno/website/pull/2385) | docs: fix the variable name in the vpol-http-get example | approved | 2026-12-22 |
 | [kyverno/website#2386](https://github.com/kyverno/website/pull/2386) | docs: use --context-file in the kyverno apply docs | approved | 2026-12-22 |
 | [kyverno/website#2389](https://github.com/kyverno/website/pull/2389) | docs: use hours in the CEL duration example | approved | 2026-12-22 |
@@ -93,8 +94,9 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 | [meshery/meshery#26420](https://github.com/meshery/meshery/pull/26420) | docs: correct meshery chart README values table and version badge | in review | 2026-12-22 |
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
+| [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): name object field buttons after the field they act on | changes requested | 2026-12-23 |
 | [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details button after its result | changes requested | 2026-12-23 |
-| [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read perf apply headers, cookies and contentType from test file | in review | 2026-12-24 |
+| [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | in review | 2026-12-24 |
 | [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES when LoadBalancer has no address | in review | 2026-12-24 |
 | [meshery/meshery#26852](https://github.com/meshery/meshery/pull/26852) | fix(server): guard typed-nil providers in credentials, contexts and events handlers | in review | 2026-12-25 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
@@ -107,6 +109,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 16:27 UTC; checke
 | [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | in review | 2026-12-23 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
+| [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | in review | 2026-12-13 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
 | [vitessio/vitess#22616](https://github.com/vitessio/vitess/pull/22616) | vtgate: wait for all streams before a merge sort returns | in review | 2026-12-22 |
 | [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: don't panic when a multi-tenant switch can't reload its state | in review | 2026-12-23 |
