@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-28 22:27 UTC; checked every 12 hours by GitHub Actions.
 
-**59** merged · **46** in review
+**66** merged · **52** in review
 
-## Merged (59)
+## Merged (66)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -18,6 +18,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checke
 | [GoogleChromeLabs/fedcm-demo#78](https://github.com/GoogleChromeLabs/fedcm-demo/pull/78) | Render client.js with the real origins | merged | 2026-12-22 |
 | [HSF/phoenix#1201](https://github.com/HSF/phoenix/pull/1201) | fix(ui-components): leave screenshot mode when fullscreen is unavailable | merged | 2026-12-22 |
 | [HSF/phoenix#1203](https://github.com/HSF/phoenix/pull/1203) | docs: add GitHub issue templates | merged | 2026-12-22 |
+| [HSF/phoenix#1204](https://github.com/HSF/phoenix/pull/1204) | fix(event-display): scale the length of calo cells instead of moving them | merged | 2026-12-22 |
+| [HSF/phoenix#1206](https://github.com/HSF/phoenix/pull/1206) | fix(event-display): only load the requested event from an ig archive | merged | 2026-12-22 |
+| [HSF/phoenix#1348](https://github.com/HSF/phoenix/pull/1348) | fix(event-display): offer the recording when a session hits its limit | merged | 2026-12-27 |
+| [HSF/phoenix#1387](https://github.com/HSF/phoenix/pull/1387) | fix(event-display): keep the cut controls on the current event's cuts | merged | 2026-12-28 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/kubespray#13876](https://github.com/kubernetes-sigs/kubespray/pull/13876) | Fix nameserver assert failing with --tags=asserts | merged | 2026-12-14 |
 | [kubernetes-sigs/kubespray#13905](https://github.com/kubernetes-sigs/kubespray/pull/13905) | Stop apt-daily-upgrade.timer with ubuntu_stop_unattended_upgrades | merged | 2026-12-22 |
@@ -40,6 +44,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checke
 | [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file when conversion fails | merged | 2026-12-24 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
+| [kubevirt/kubevirt#20606](https://github.com/kubevirt/kubevirt/pull/20606) | docs: update the passt and macvtap user guide links | merged | 2026-12-25 |
 | [kubevirt/user-guide#1084](https://github.com/kubevirt/user-guide/pull/1084) | network: document passtBinding as GA in v1.11 | merged | 2026-12-26 |
 | [meshery/meshery#26534](https://github.com/meshery/meshery/pull/26534) | fix(mesheryctl): validate --qps and --concurrent-requests early in perf apply | merged | 2026-12-23 |
 | [meshery/meshery#26777](https://github.com/meshery/meshery/pull/26777) | [Docs] Use existing mesheryctl commands in the code contributor agent guide | merged | 2026-12-24 |
@@ -66,14 +71,19 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checke
 | [stdlib-js/stdlib#17788](https://github.com/stdlib-js/stdlib/pull/17788) | fix: ensure correct rounding of the running sum | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17825](https://github.com/stdlib-js/stdlib/pull/17825) | fix: preserve direction in `dstructs/doubly-linked-list` iterators | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
+| [stdlib-js/stdlib#17933](https://github.com/stdlib-js/stdlib/pull/17933) | fix: compute values from `start` to avoid rounding errors in `iter/unitspace` | merged | 2026-12-25 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
+| [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | merged | 2026-12-23 |
 
-## In review (46)
+## In review (52)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
 | [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
+| [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | changes requested | 2026-12-22 |
+| [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | changes requested | 2026-12-22 |
+| [kubernetes-sigs/headlamp#9834](https://github.com/kubernetes-sigs/headlamp/pull/9834) | build: Honor image variables in the image:build script | changes requested | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9841](https://github.com/kubernetes-sigs/headlamp/pull/9841) | plugins: custom-theme: Remove link to a missing test file | in review | 2026-12-23 |
 | [kubernetes-sigs/kueue#20394](https://github.com/kubernetes-sigs/kueue/pull/20394) | Skip SchedulerSimulator initialization for read-only snapshots | in review | 2026-12-03 |
 | [kubernetes-sigs/kueue#21041](https://github.com/kubernetes-sigs/kueue/pull/21041) | Ray: match PodSetInfo by name in RestorePodSetsInfo | in review | 2026-12-11 |
@@ -83,8 +93,11 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checke
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
 | [kubevirt/containerized-data-importer#4405](https://github.com/kubevirt/containerized-data-importer/pull/4405) | Round up a fractional source capacity when detecting the clone size | in review | 2026-12-25 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
+| [kubevirt/kubevirt#20556](https://github.com/kubevirt/kubevirt/pull/20556) | docs: fix the smbios and passt binding sidecar examples | in review | 2026-12-24 |
+| [kubevirt/kubevirt#20585](https://github.com/kubevirt/kubevirt/pull/20585) | virtctl: do not truncate UDP datagrams when port forwarding | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20605](https://github.com/kubevirt/kubevirt/pull/20605) | virtctl: fix help examples that fail to parse | in review | 2026-12-25 |
-| [kubevirt/kubevirt#20606](https://github.com/kubevirt/kubevirt/pull/20606) | docs: update the passt and macvtap user guide links | in review | 2026-12-25 |
+| [kubevirt/kubevirt#20607](https://github.com/kubevirt/kubevirt/pull/20607) | virt-launcher: fix a panic on a tagged mediated-device hostDevice | in review | 2026-12-25 |
+| [kubevirt/kubevirt#20617](https://github.com/kubevirt/kubevirt/pull/20617) | virt-launcher: list tagged GPUs in the device metadata | in review | 2026-12-25 |
 | [kyverno/website#2385](https://github.com/kyverno/website/pull/2385) | docs: fix the variable name in the vpol-http-get example | approved | 2026-12-22 |
 | [kyverno/website#2386](https://github.com/kyverno/website/pull/2386) | docs: use --context-file in the kyverno apply docs | approved | 2026-12-22 |
 | [kyverno/website#2389](https://github.com/kyverno/website/pull/2389) | docs: use hours in the CEL duration example | approved | 2026-12-22 |
@@ -109,12 +122,12 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checke
 | [StabilityNexus/Gluon-Ergo-UI#159](https://github.com/StabilityNexus/Gluon-Ergo-UI/pull/159) | Show each wallet only its own transaction history | changes requested | 2026-12-24 |
 | [StabilityNexus/StablePay-MerchantDashboard#89](https://github.com/StabilityNexus/StablePay-MerchantDashboard/pull/89) | Stop crashing when the browser blocks site data | changes requested | 2026-12-24 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
-| [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | in review | 2026-12-23 |
+| [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | approved | 2026-12-23 |
+| [stdlib-js/stdlib#17935](https://github.com/stdlib-js/stdlib/pull/17935) | fix: handle empty input in `utils/zip` and `utils/unzip` and reject out-of-range indices | changes requested | 2026-12-25 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | in review | 2026-12-13 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
 | [vitessio/vitess#22616](https://github.com/vitessio/vitess/pull/22616) | vtgate: wait for all streams before a merge sort returns | in review | 2026-12-22 |
 | [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: don't panic when a multi-tenant switch can't reload its state | in review | 2026-12-23 |
-| [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | in review | 2026-12-23 |
 | [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
