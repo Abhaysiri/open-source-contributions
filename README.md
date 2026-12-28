@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-28 06:30 UTC; checked every 12 hours by GitHub Actions.
 
-**55** merged · **47** in review
+**59** merged · **46** in review
 
-## Merged (55)
+## Merged (59)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -32,8 +32,12 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checke
 | [kubescape/kubescape#7237](https://github.com/kubescape/kubescape/pull/7237) | docs(httphandler): DELETE /v1/results needs an id or all=true | merged | 2026-12-22 |
 | [kubescape/kubescape#7238](https://github.com/kubescape/kubescape/pull/7238) | docs(httphandler): send the API token in the examples | merged | 2026-12-22 |
 | [kubescape/kubescape#7248](https://github.com/kubescape/kubescape/pull/7248) | docs(exceptions): label values support regex | merged | 2026-12-23 |
+| [kubescape/kubescape#7381](https://github.com/kubescape/kubescape/pull/7381) | docs: update the microservice example for API authentication | merged | 2026-12-24 |
 | [kubescape/kubescape#7382](https://github.com/kubescape/kubescape/pull/7382) | docs: fix broken code block in MCP server guide and a dead anchor | merged | 2026-12-24 |
 | [kubescape/kubescape#7383](https://github.com/kubescape/kubescape/pull/7383) | docs: correct Go version, version ldflags and make targets in build guide | merged | 2026-12-24 |
+| [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): reject a file with an entry that would match everything by mistake | merged | 2026-12-24 |
+| [kubescape/kubescape#7394](https://github.com/kubescape/kubescape/pull/7394) | fix(scan): report unknown framework names listed with all | merged | 2026-12-24 |
+| [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file when conversion fails | merged | 2026-12-24 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
 | [kubevirt/user-guide#1084](https://github.com/kubevirt/user-guide/pull/1084) | network: document passtBinding as GA in v1.11 | merged | 2026-12-26 |
@@ -64,7 +68,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checke
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 
-## In review (47)
+## In review (46)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -76,10 +80,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checke
 | [kubernetes-sigs/kueue#21046](https://github.com/kubernetes-sigs/kueue/pull/21046) | Ray: only recheck partial-preemption annotations on update when changed | in review | 2026-12-11 |
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubernetes/minikube#24350](https://github.com/kubernetes/minikube/pull/24350) | kic: accept lowercase Windows drives and rprivate in --mount-string | in review | 2026-12-26 |
-| [kubescape/kubescape#7381](https://github.com/kubescape/kubescape/pull/7381) | docs: update the microservice example for API authentication | approved | 2026-12-24 |
-| [kubescape/kubescape#7393](https://github.com/kubescape/kubescape/pull/7393) | fix(exceptions): reject a file with an entry that would match everything by mistake | changes requested | 2026-12-24 |
-| [kubescape/kubescape#7394](https://github.com/kubescape/kubescape/pull/7394) | fix(scan): report unknown framework names listed with all | approved | 2026-12-24 |
-| [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file when conversion fails | approved | 2026-12-24 |
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
 | [kubevirt/containerized-data-importer#4405](https://github.com/kubevirt/containerized-data-importer/pull/4405) | Round up a fractional source capacity when detecting the clone size | in review | 2026-12-25 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
@@ -94,12 +94,15 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-27 18:04 UTC; checke
 | [meshery/meshery#26420](https://github.com/meshery/meshery/pull/26420) | docs: correct meshery chart README values table and version badge | in review | 2026-12-22 |
 | [meshery/meshery#26432](https://github.com/meshery/meshery/pull/26432) | docs: use port-forward for the Helm chart README health check | in review | 2026-12-22 |
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
-| [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): name object field buttons after the field they act on | changes requested | 2026-12-23 |
-| [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details button after its result | changes requested | 2026-12-23 |
+| [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): name object field add and expand buttons after the field title | changes requested | 2026-12-23 |
+| [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details buttons after their result | changes requested | 2026-12-23 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | in review | 2026-12-24 |
 | [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES when LoadBalancer has no address | in review | 2026-12-24 |
 | [meshery/meshery#26852](https://github.com/meshery/meshery/pull/26852) | fix(server): guard typed-nil providers in credentials, contexts and events handlers | in review | 2026-12-25 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
+| [meshery/meshery#27210](https://github.com/meshery/meshery/pull/27210) | fix(server): list re-imported Kubernetes contexts whatever their stored status | in review | 2026-12-27 |
+| [meshery/meshery#27212](https://github.com/meshery/meshery/pull/27212) | fix(server): require organizationId when creating environments and workspaces | in review | 2026-12-27 |
+| [meshery/meshery#27216](https://github.com/meshery/meshery/pull/27216) | fix(server): reject invalid connection kind and status with 400 | approved | 2026-12-27 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [prometheus/prometheus#21029](https://github.com/prometheus/prometheus/pull/21029) | discovery/aws: apply HTTP client defaults to aws_sd_configs | in review | 2026-12-25 |
