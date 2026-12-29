@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-29 19:57 UTC; checked every 12 hours by GitHub Actions.
 
-**67** merged · **52** in review
+**69** merged · **52** in review
 
-## Merged (67)
+## Merged (69)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -71,8 +71,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checke
 | [prometheus/prometheus#21004](https://github.com/prometheus/prometheus/pull/21004) | discovery/aws: reject empty filter entries | merged | 2026-12-23 |
 | [stdlib-js/stdlib#17788](https://github.com/stdlib-js/stdlib/pull/17788) | fix: ensure correct rounding of the running sum | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17825](https://github.com/stdlib-js/stdlib/pull/17825) | fix: preserve direction in `dstructs/doubly-linked-list` iterators | merged | 2026-12-22 |
+| [stdlib-js/stdlib#17827](https://github.com/stdlib-js/stdlib/pull/17827) | docs: fix incorrect outputs and broken examples | merged | 2026-12-22 |
 | [stdlib-js/stdlib#17836](https://github.com/stdlib-js/stdlib/pull/17836) | fix: respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` | merged | 2026-12-23 |
 | [stdlib-js/stdlib#17933](https://github.com/stdlib-js/stdlib/pull/17933) | fix: compute values from `start` to avoid rounding errors in `iter/unitspace` | merged | 2026-12-25 |
+| [stdlib-js/stdlib#17935](https://github.com/stdlib-js/stdlib/pull/17935) | fix: handle empty input and reject out-of-range indices | merged | 2026-12-25 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | merged | 2026-12-23 |
 
@@ -82,6 +84,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checke
 |---|---|---|---|
 | [Apicurio/apicurio-registry#11725](https://github.com/Apicurio/apicurio-registry/pull/11725) | fix(openapi): allow JSON Schema examples keyword in OpenAPI 3.1+ schemas | in review | 2026-12-12 |
 | [cert-manager/issuer-lib#580](https://github.com/cert-manager/issuer-lib/pull/580) | fix: call IgnoreIssuer before writing to a request | in review | 2026-12-14 |
+| [GoogleChromeLabs/webmcp-tools#749](https://github.com/GoogleChromeLabs/webmcp-tools/pull/749) | fix: report a failure when there is no pizza topping to remove | changes requested | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | changes requested | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | changes requested | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9834](https://github.com/kubernetes-sigs/headlamp/pull/9834) | build: Honor image variables in the image:build script | changes requested | 2026-12-22 |
@@ -111,7 +114,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checke
 | [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): name object field add and expand buttons after the field title | changes requested | 2026-12-23 |
 | [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details buttons after their result | changes requested | 2026-12-23 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | in review | 2026-12-24 |
-| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES when LoadBalancer has no address | in review | 2026-12-24 |
+| [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES while LoadBalancer is pending | in review | 2026-12-24 |
 | [meshery/meshery#26852](https://github.com/meshery/meshery/pull/26852) | fix(server): guard typed-nil providers in credentials, contexts and events handlers | in review | 2026-12-25 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
 | [meshery/meshery#27210](https://github.com/meshery/meshery/pull/27210) | fix(server): list re-imported Kubernetes contexts whatever their stored status | in review | 2026-12-27 |
@@ -124,7 +127,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checke
 | [StabilityNexus/StablePay-MerchantDashboard#89](https://github.com/StabilityNexus/StablePay-MerchantDashboard/pull/89) | Stop crashing when the browser blocks site data | changes requested | 2026-12-24 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
 | [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings in `string/base/last-code-point` | approved | 2026-12-23 |
-| [stdlib-js/stdlib#17935](https://github.com/stdlib-js/stdlib/pull/17935) | fix: handle empty input in `utils/zip` and `utils/unzip` and reject out-of-range indices | changes requested | 2026-12-25 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | in review | 2026-12-13 |
