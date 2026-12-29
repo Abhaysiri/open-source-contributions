@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-28 22:27 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-29 07:05 UTC; checked every 12 hours by GitHub Actions.
 
-**66** merged · **52** in review
+**67** merged · **52** in review
 
-## Merged (66)
+## Merged (67)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-28 22:27 UTC; checke
 | [HSF/phoenix#1201](https://github.com/HSF/phoenix/pull/1201) | fix(ui-components): leave screenshot mode when fullscreen is unavailable | merged | 2026-12-22 |
 | [HSF/phoenix#1203](https://github.com/HSF/phoenix/pull/1203) | docs: add GitHub issue templates | merged | 2026-12-22 |
 | [HSF/phoenix#1204](https://github.com/HSF/phoenix/pull/1204) | fix(event-display): scale the length of calo cells instead of moving them | merged | 2026-12-22 |
+| [HSF/phoenix#1205](https://github.com/HSF/phoenix/pull/1205) | fix(event-display): keep cuts missing from a loaded state registered | merged | 2026-12-22 |
 | [HSF/phoenix#1206](https://github.com/HSF/phoenix/pull/1206) | fix(event-display): only load the requested event from an ig archive | merged | 2026-12-22 |
 | [HSF/phoenix#1348](https://github.com/HSF/phoenix/pull/1348) | fix(event-display): offer the recording when a session hits its limit | merged | 2026-12-27 |
 | [HSF/phoenix#1387](https://github.com/HSF/phoenix/pull/1387) | fix(event-display): keep the cut controls on the current event's cuts | merged | 2026-12-28 |
