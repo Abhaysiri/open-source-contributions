@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-31 15:12 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-31 19:50 UTC; checked every 12 hours by GitHub Actions.
 
-**77** merged · **49** in review
+**80** merged · **49** in review
 
-## Merged (77)
+## Merged (80)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -23,6 +23,9 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 15:12 UTC; checke
 | [HSF/phoenix#1206](https://github.com/HSF/phoenix/pull/1206) | fix(event-display): only load the requested event from an ig archive | merged | 2026-12-22 |
 | [HSF/phoenix#1348](https://github.com/HSF/phoenix/pull/1348) | fix(event-display): offer the recording when a session hits its limit | merged | 2026-12-27 |
 | [HSF/phoenix#1387](https://github.com/HSF/phoenix/pull/1387) | fix(event-display): keep the cut controls on the current event's cuts | merged | 2026-12-28 |
+| [HSF/phoenix#1544](https://github.com/HSF/phoenix/pull/1544) | fix(event-display): keep the event size in VR and AR when the event changes | merged | 2026-12-31 |
+| [HSF/phoenix#1545](https://github.com/HSF/phoenix/pull/1545) | fix(event-display): copy the initial state when a recording starts | merged | 2026-12-31 |
+| [HSF/phoenix#1546](https://github.com/HSF/phoenix/pull/1546) | fix(event-display): use the floor reference space for VR after an AR session | merged | 2026-12-31 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | merged | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | merged | 2026-12-22 |
