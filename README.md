@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-30 23:41 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checked every 12 hours by GitHub Actions.
 
-**74** merged · **50** in review
+**75** merged · **49** in review
 
-## Merged (74)
+## Merged (75)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-30 23:41 UTC; checke
 | [NVIDIA/cudaq-pulse#930](https://github.com/NVIDIA/cudaq-pulse/pull/930) | docs: export and document CallRecord on Simulation API page | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#932](https://github.com/NVIDIA/cudaq-pulse/pull/932) | fix: report gaussian_square width and Time sigma errors in kernel units | merged | 2026-12-11 |
+| [OneBusAway/maglev#2535](https://github.com/OneBusAway/maglev/pull/2535) | Fix load test README commands and k6 link | merged | 2026-12-22 |
 | [OneBusAway/vehicle-positions#1238](https://github.com/OneBusAway/vehicle-positions/pull/1238) | Send an alert once when Retry all finds two failed posts | merged | 2026-12-22 |
 | [OneBusAway/vehicle-positions#1240](https://github.com/OneBusAway/vehicle-positions/pull/1240) | Refuse alert retries when no webhook is set | merged | 2026-12-22 |
 | [open-telemetry/community#3927](https://github.com/open-telemetry/community/pull/3927) | docs: update archived open-telemetry/oteps links in security-semconv | merged | 2026-12-13 |
@@ -83,7 +84,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-30 23:41 UTC; checke
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | merged | 2026-12-23 |
 
-## In review (50)
+## In review (49)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -99,7 +100,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-30 23:41 UTC; checke
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
 | [kubevirt/containerized-data-importer#4405](https://github.com/kubevirt/containerized-data-importer/pull/4405) | Round up a fractional source capacity when detecting the clone size | in review | 2026-12-25 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
-| [kubevirt/kubevirt#20556](https://github.com/kubevirt/kubevirt/pull/20556) | docs: fix the smbios and passt binding sidecar examples | in review | 2026-12-24 |
+| [kubevirt/kubevirt#20556](https://github.com/kubevirt/kubevirt/pull/20556) | docs: fix the network name in the passt sidecar example | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20566](https://github.com/kubevirt/kubevirt/pull/20566) | docs: fix broken links and a template file name | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20585](https://github.com/kubevirt/kubevirt/pull/20585) | virtctl: do not truncate UDP datagrams when port forwarding | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20605](https://github.com/kubevirt/kubevirt/pull/20605) | virtctl: fix help examples that fail to parse | in review | 2026-12-25 |
@@ -119,7 +120,6 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-30 23:41 UTC; checke
 | [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details buttons after their result | changes requested | 2026-12-23 |
 | [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | in review | 2026-12-24 |
 | [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES while LoadBalancer is pending | in review | 2026-12-24 |
-| [meshery/meshery#26852](https://github.com/meshery/meshery/pull/26852) | fix(server): guard typed-nil providers in credentials, contexts and events handlers | in review | 2026-12-25 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
 | [meshery/meshery#27210](https://github.com/meshery/meshery/pull/27210) | fix(server): list re-imported Kubernetes contexts whatever their stored status | in review | 2026-12-27 |
 | [meshery/meshery#27212](https://github.com/meshery/meshery/pull/27212) | fix(server): require organizationId when creating environments and workspaces | in review | 2026-12-27 |
