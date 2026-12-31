@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2026-12-31 15:12 UTC; checked every 12 hours by GitHub Actions.
 
-**75** merged · **49** in review
+**77** merged · **49** in review
 
-## Merged (75)
+## Merged (77)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -49,12 +49,14 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checke
 | [kubescape/kubescape#7395](https://github.com/kubescape/kubescape/pull/7395) | fix(printer): write YAML reports with control characters and keep the old file when conversion fails | merged | 2026-12-24 |
 | [kubevela/kubevela#8067](https://github.com/kubevela/kubevela/pull/8067) | Fix: return the error when the vela top cluster view times out | merged | 2026-12-20 |
 | [kubevela/kubevela#8068](https://github.com/kubevela/kubevela/pull/8068) | Test(e2e): remove the widgets CRD from the worker after the helmchart specs | merged | 2026-12-20 |
+| [kubevirt/kubevirt#20556](https://github.com/kubevirt/kubevirt/pull/20556) | docs: fix the network name in the passt sidecar example | merged | 2026-12-24 |
 | [kubevirt/kubevirt#20606](https://github.com/kubevirt/kubevirt/pull/20606) | docs: update the passt and macvtap user guide links | merged | 2026-12-25 |
 | [kubevirt/user-guide#1084](https://github.com/kubevirt/user-guide/pull/1084) | network: document passtBinding as GA in v1.11 | merged | 2026-12-26 |
 | [meshery/meshery#26534](https://github.com/meshery/meshery/pull/26534) | fix(mesheryctl): validate --qps and --concurrent-requests early in perf apply | merged | 2026-12-23 |
 | [meshery/meshery#26777](https://github.com/meshery/meshery/pull/26777) | [Docs] Use existing mesheryctl commands in the code contributor agent guide | merged | 2026-12-24 |
 | [meshery/meshery#26778](https://github.com/meshery/meshery/pull/26778) | [Docs] Use current TypeScript file names in the relationship fixture agent guide | merged | 2026-12-24 |
 | [meshery/meshery#26785](https://github.com/meshery/meshery/pull/26785) | docs: fix the client events route in the server events guide | merged | 2026-12-24 |
+| [meshery/meshery#27216](https://github.com/meshery/meshery/pull/27216) | fix(server): validate connection kind and status in save and update handlers | merged | 2026-12-27 |
 | [meshery/meshery-operator#1027](https://github.com/meshery/meshery-operator/pull/1027) | fix(controllers): stop writing the stale Processing condition | merged | 2026-12-23 |
 | [NVIDIA/cudaq-pulse#930](https://github.com/NVIDIA/cudaq-pulse/pull/930) | docs: export and document CallRecord on Simulation API page | merged | 2026-12-11 |
 | [NVIDIA/cudaq-pulse#931](https://github.com/NVIDIA/cudaq-pulse/pull/931) | docs: add Example blocks to SimulationResult and Branch.answers | merged | 2026-12-11 |
@@ -98,9 +100,10 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checke
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubernetes/minikube#24350](https://github.com/kubernetes/minikube/pull/24350) | kic: accept lowercase Windows drives and rprivate in --mount-string | in review | 2026-12-26 |
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
+| [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | in review | 2026-12-14 |
+| [kubevirt/containerized-data-importer#4391](https://github.com/kubevirt/containerized-data-importer/pull/4391) | Fix bazel builds from a git worktree | in review | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4405](https://github.com/kubevirt/containerized-data-importer/pull/4405) | Round up a fractional source capacity when detecting the clone size | in review | 2026-12-25 |
 | [kubevirt/kubevirt#20424](https://github.com/kubevirt/kubevirt/pull/20424) | defaults: enable the hyperv clock timer when synictimer is set | in review | 2026-12-17 |
-| [kubevirt/kubevirt#20556](https://github.com/kubevirt/kubevirt/pull/20556) | docs: fix the network name in the passt sidecar example | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20566](https://github.com/kubevirt/kubevirt/pull/20566) | docs: fix broken links and a template file name | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20585](https://github.com/kubevirt/kubevirt/pull/20585) | virtctl: do not truncate UDP datagrams when port forwarding | in review | 2026-12-24 |
 | [kubevirt/kubevirt#20605](https://github.com/kubevirt/kubevirt/pull/20605) | virtctl: fix help examples that fail to parse | in review | 2026-12-25 |
@@ -122,8 +125,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checke
 | [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES while LoadBalancer is pending | in review | 2026-12-24 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
 | [meshery/meshery#27210](https://github.com/meshery/meshery/pull/27210) | fix(server): list re-imported Kubernetes contexts whatever their stored status | in review | 2026-12-27 |
-| [meshery/meshery#27212](https://github.com/meshery/meshery/pull/27212) | fix(server): require organizationId when creating environments and workspaces | in review | 2026-12-27 |
-| [meshery/meshery#27216](https://github.com/meshery/meshery/pull/27216) | fix(server): reject invalid connection kind and status with 400 | approved | 2026-12-27 |
+| [meshery/meshery#27212](https://github.com/meshery/meshery/pull/27212) | fix(server): require a valid organizationId when creating environments and workspaces | in review | 2026-12-27 |
 | [metal3-io/baremetal-operator#3944](https://github.com/metal3-io/baremetal-operator/pull/3944) | :bug: Refresh HFS and HFC when the host finishes cleaning or servicing | in review | 2026-12-14 |
 | [open-telemetry/opentelemetry-specification#5508](https://github.com/open-telemetry/opentelemetry-specification/pull/5508) | docs: update archived open-telemetry/oteps links to local oteps/ | approved | 2026-12-13 |
 | [prometheus/prometheus#21029](https://github.com/prometheus/prometheus/pull/21029) | discovery/aws: apply HTTP client defaults to aws_sd_configs | in review | 2026-12-25 |
@@ -132,8 +134,8 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 06:20 UTC; checke
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
-| [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: type negated uint64 expressions as Decimal | in review | 2026-12-13 |
+| [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: return out of range when negating a large uint64 | in review | 2026-12-13 |
 | [vitessio/vitess#22510](https://github.com/vitessio/vitess/pull/22510) | balancer: treat the local cell as a vtgate cell in prefer-cell mode | in review | 2026-12-14 |
 | [vitessio/vitess#22616](https://github.com/vitessio/vitess/pull/22616) | vtgate: wait for all streams before a merge sort returns | in review | 2026-12-22 |
-| [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: don't panic when a multi-tenant switch can't reload its state | in review | 2026-12-23 |
+| [vitessio/vitess#22618](https://github.com/vitessio/vitess/pull/22618) | workflow: test routing rules for a multi-tenant switch whose reload fails | in review | 2026-12-23 |
 | [WasmEdge/WasmEdge#5887](https://github.com/WasmEdge/WasmEdge/pull/5887) | fix(examples): correct the mandelbrot, get-string and zlib examples | changes requested | 2026-12-22 |
