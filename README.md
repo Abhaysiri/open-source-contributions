@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2026-12-31 19:50 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2027-01-01 06:53 UTC; checked every 12 hours by GitHub Actions.
 
-**80** merged · **49** in review
+**81** merged · **49** in review
 
-## Merged (80)
+## Merged (81)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 19:50 UTC; checke
 | [HSF/phoenix#1544](https://github.com/HSF/phoenix/pull/1544) | fix(event-display): keep the event size in VR and AR when the event changes | merged | 2026-12-31 |
 | [HSF/phoenix#1545](https://github.com/HSF/phoenix/pull/1545) | fix(event-display): copy the initial state when a recording starts | merged | 2026-12-31 |
 | [HSF/phoenix#1546](https://github.com/HSF/phoenix/pull/1546) | fix(event-display): use the floor reference space for VR after an AR session | merged | 2026-12-31 |
+| [HSF/phoenix#1560](https://github.com/HSF/phoenix/pull/1560) | fix(event-display): name each scene of a multi-scene glTF file after itself | merged | 2026-12-31 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | merged | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | merged | 2026-12-22 |
@@ -124,7 +125,7 @@ Pull requests raised since 2026-11-21. Last changed 2026-12-31 19:50 UTC; checke
 | [meshery/meshery#26439](https://github.com/meshery/meshery/pull/26439) | docs(helm): explain enabling the existing startup probe in HEALTHCHECKS.md | in review | 2026-12-22 |
 | [meshery/meshery#26526](https://github.com/meshery/meshery/pull/26526) | fix(ui): name object field add and expand buttons after the field title | changes requested | 2026-12-23 |
 | [meshery/meshery#26535](https://github.com/meshery/meshery/pull/26535) | fix(ui): name performance result details buttons after their result | changes requested | 2026-12-23 |
-| [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | in review | 2026-12-24 |
+| [meshery/meshery#26676](https://github.com/meshery/meshery/pull/26676) | fix(mesheryctl): read headers, cookies and contentType from perf apply test file | approved | 2026-12-24 |
 | [meshery/meshery#26802](https://github.com/meshery/meshery/pull/26802) | fix(helm): print nothing in chart NOTES while LoadBalancer is pending | in review | 2026-12-24 |
 | [meshery/meshery#26857](https://github.com/meshery/meshery/pull/26857) | [Docs] State what the provider parity suite asserts | in review | 2026-12-25 |
 | [meshery/meshery#27210](https://github.com/meshery/meshery/pull/27210) | fix(server): list re-imported Kubernetes contexts whatever their stored status | in review | 2026-12-27 |
