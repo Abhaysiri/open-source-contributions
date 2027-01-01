@@ -1,10 +1,10 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2027-01-01 06:53 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checked every 12 hours by GitHub Actions.
 
-**81** merged · **49** in review
+**85** merged · **49** in review
 
-## Merged (81)
+## Merged (85)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -27,6 +27,10 @@ Pull requests raised since 2026-11-21. Last changed 2027-01-01 06:53 UTC; checke
 | [HSF/phoenix#1545](https://github.com/HSF/phoenix/pull/1545) | fix(event-display): copy the initial state when a recording starts | merged | 2026-12-31 |
 | [HSF/phoenix#1546](https://github.com/HSF/phoenix/pull/1546) | fix(event-display): use the floor reference space for VR after an AR session | merged | 2026-12-31 |
 | [HSF/phoenix#1560](https://github.com/HSF/phoenix/pull/1560) | fix(event-display): name each scene of a multi-scene glTF file after itself | merged | 2026-12-31 |
+| [HSF/phoenix#1644](https://github.com/HSF/phoenix/pull/1644) | fix(event-display): skip empty events when stepping through events | merged | 2027-01-01 |
+| [HSF/phoenix#1645](https://github.com/HSF/phoenix/pull/1645) | fix(event-display): list the cells of a PlanarCaloCells collection | merged | 2027-01-01 |
+| [HSF/phoenix#1646](https://github.com/HSF/phoenix/pull/1646) | fix(event-display): draw compound object tracks which give pT | merged | 2027-01-01 |
+| [HSF/phoenix#1647](https://github.com/HSF/phoenix/pull/1647) | fix(ui-components): show muon and electron pt in the eta-phi map | merged | 2027-01-01 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | merged | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | merged | 2026-12-22 |
