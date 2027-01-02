@@ -1,13 +1,14 @@
 # Open source contributions by @Abhaysiri
 
-Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checked every 12 hours by GitHub Actions.
+Pull requests raised since 2026-11-21. Last changed 2027-01-02 13:53 UTC; checked every 12 hours by GitHub Actions.
 
-**85** merged · **49** in review
+**90** merged · **51** in review
 
-## Merged (85)
+## Merged (90)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
+| [c2siorg/Webiu#794](https://github.com/c2siorg/Webiu/pull/794) | fix(ui): use the repository owner for project counts and links | merged | 2026-12-24 |
 | [CanastaWiki/Canasta-CLI#2815](https://github.com/CanastaWiki/Canasta-CLI/pull/2815) | Give upgrade the host crontab in Docker mode | merged | 2026-12-22 |
 | [CanastaWiki/Canasta-CLI#2818](https://github.com/CanastaWiki/Canasta-CLI/pull/2818) | Give each instance its own account on an external database | merged | 2026-12-23 |
 | [CanastaWiki/Canasta-CLI#2820](https://github.com/CanastaWiki/Canasta-CLI/pull/2820) | Show hyphenated commands as typed in the command reference | merged | 2026-12-23 |
@@ -31,6 +32,9 @@ Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checke
 | [HSF/phoenix#1645](https://github.com/HSF/phoenix/pull/1645) | fix(event-display): list the cells of a PlanarCaloCells collection | merged | 2027-01-01 |
 | [HSF/phoenix#1646](https://github.com/HSF/phoenix/pull/1646) | fix(event-display): draw compound object tracks which give pT | merged | 2027-01-01 |
 | [HSF/phoenix#1647](https://github.com/HSF/phoenix/pull/1647) | fix(ui-components): show muon and electron pt in the eta-phi map | merged | 2027-01-01 |
+| [HSF/phoenix#1654](https://github.com/HSF/phoenix/pull/1654) | fix(event-display): load the rest of an event when one object is damaged | merged | 2027-01-01 |
+| [HSF/phoenix#1656](https://github.com/HSF/phoenix/pull/1656) | fix(event-display): keep jet colours in saved .phnx scenes | merged | 2027-01-01 |
+| [HSF/phoenix#1680](https://github.com/HSF/phoenix/pull/1680) | fix(event-display): leave Ctrl, Cmd and Alt combinations to the browser | merged | 2027-01-01 |
 | [kubernetes-sigs/aws-load-balancer-controller#5008](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5008) | fix: format LB SG and backend SG tokens as strings in structured logs | merged | 2026-12-13 |
 | [kubernetes-sigs/headlamp#9816](https://github.com/kubernetes-sigs/headlamp/pull/9816) | docs: Fix watch-plugins-changes flag in minikube example | merged | 2026-12-22 |
 | [kubernetes-sigs/headlamp#9817](https://github.com/kubernetes-sigs/headlamp/pull/9817) | charts: Correct securityContext defaults in README | merged | 2026-12-22 |
@@ -91,10 +95,11 @@ Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checke
 | [stdlib-js/stdlib#17837](https://github.com/stdlib-js/stdlib/pull/17837) | fix: return last code point for single code unit strings | merged | 2026-12-23 |
 | [stdlib-js/stdlib#17933](https://github.com/stdlib-js/stdlib/pull/17933) | fix: compute values from `start` to avoid rounding errors in `iter/unitspace` | merged | 2026-12-25 |
 | [stdlib-js/stdlib#17935](https://github.com/stdlib-js/stdlib/pull/17935) | fix: handle empty input and reject out-of-range indices | merged | 2026-12-25 |
+| [sugarlabs/musicblocks#11797](https://github.com/sugarlabs/musicblocks/pull/11797) | fix(meter): save strong beat blocks with the translated action name | merged | 2026-12-26 |
 | [sustainable-computing-io/kepler#2855](https://github.com/sustainable-computing-io/kepler/pull/2855) | fix(resource): fall back to the short container ID for container_name | merged | 2026-12-20 |
 | [vitessio/vitess#22619](https://github.com/vitessio/vitess/pull/22619) | vtorc: don't fail the topo refresh for one missing watched keyspace | merged | 2026-12-23 |
 
-## In review (49)
+## In review (51)
 
 | PR | Title | Status | Raised |
 |---|---|---|---|
@@ -108,6 +113,7 @@ Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checke
 | [kubernetes-sigs/kueue#21047](https://github.com/kubernetes-sigs/kueue/pull/21047) | SparkApplication: validate partial-preemption floor when gaining a queue on update | in review | 2026-12-11 |
 | [kubernetes/minikube#24350](https://github.com/kubernetes/minikube/pull/24350) | kic: accept lowercase Windows drives and rprivate in --mount-string | in review | 2026-12-26 |
 | [kubescape/kubescape#7419](https://github.com/kubescape/kubescape/pull/7419) | fix(mcpserver): evaluate CEL rules in the admission environment | in review | 2026-12-24 |
+| [kubescape/kubescape#7420](https://github.com/kubescape/kubescape/pull/7420) | fix(mcpserver): reject unknown arguments when creating a policy binding | in review | 2026-12-24 |
 | [kubevirt/containerized-data-importer#4390](https://github.com/kubevirt/containerized-data-importer/pull/4390) | Skip builder ownership cleanup when RUN_UID or RUN_GID is empty | in review | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4391](https://github.com/kubevirt/containerized-data-importer/pull/4391) | Fix bazel builds from a git worktree | in review | 2026-12-14 |
 | [kubevirt/containerized-data-importer#4405](https://github.com/kubevirt/containerized-data-importer/pull/4405) | Round up a fractional source capacity when detecting the clone size | in review | 2026-12-25 |
@@ -140,6 +146,7 @@ Pull requests raised since 2026-11-21. Last changed 2027-01-01 19:52 UTC; checke
 | [StabilityNexus/Gluon-Ergo-UI#159](https://github.com/StabilityNexus/Gluon-Ergo-UI/pull/159) | Show each wallet only its own transaction history | changes requested | 2026-12-24 |
 | [StabilityNexus/StablePay-MerchantDashboard#89](https://github.com/StabilityNexus/StablePay-MerchantDashboard/pull/89) | Stop crashing when the browser blocks site data | changes requested | 2026-12-24 |
 | [stdlib-js/stdlib#17826](https://github.com/stdlib-js/stdlib/pull/17826) | fix: handle negative years in `time/iso-weeks-in-year` | in review | 2026-12-22 |
+| [sugarlabs/musicblocks#11795](https://github.com/sugarlabs/musicblocks/pull/11795) | fix(blocks): keep a redone deletion in the undo history | in review | 2026-12-26 |
 | [tikv/client-java#803](https://github.com/tikv/client-java/pull/803) | [close #799] Keep BINARY and VARBINARY values as bytes on row format V2 | approved | 2026-12-14 |
 | [tikv/pd#11892](https://github.com/tikv/pd/pull/11892) | checker: keep a Region pending when its operators are rejected | approved | 2026-12-14 |
 | [vitessio/vitess#22498](https://github.com/vitessio/vitess/pull/22498) | evalengine: return out of range when negating a large uint64 | in review | 2026-12-13 |
